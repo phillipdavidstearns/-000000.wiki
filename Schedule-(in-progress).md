@@ -1,5 +1,3 @@
-# Seminar Schedule (in progress)
-
 This schedule is still unfolding. The current list represents the topics I was initially hoping to be working through during my time here in residence. The idea was to keep the topics and my research concurrent. It's already clear that we may diverge wildly from this plan, and that's OK.
 
 ## April
