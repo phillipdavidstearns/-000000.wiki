@@ -1,19 +1,20 @@
 This schedule is still unfolding. The current list represents the topics I was initially hoping to be working through during my time here in residence. The idea was to keep the topics and my research concurrent. It's already clear that we may diverge wildly from this plan, and that's OK.
 
 ## April
-* Week 1 - Download complete - Presentation of preliminary research, lines of thought, avenues for research.
-* Week 2 - Ghosts in the Machine (bots and other algorithmic instantiations of autonomous disembodied anthropogenic agency)
-* Week 3 - Algorithmic art (as activist interventions and inquiries)
-* Week 4 - WORKSHOP How to code a bot?
+* 06/04/2017 - Introduction to the Digital Dark Age - A Story of Zero
+* 13/04/2017 - Ghosts in the Machine? - An overview of Algorithms
+* 27/04/2017 - Student Project Check-in - Introduction to modern Malware 
+
 
 ## May
-* Week 1 - Thingiverse and the Internet of Things
-* Week 2 - Virtual Reality and Post Fact Politics (a flight from reality)
-* Week 3 - Living in a post scarcity world (the sharing economy in the US and abroad)
-* Week 4 - WORKSHOP - DIY YouTube U(niversity) - How to make a subversive online tutorial
+* 04/05/2017 - Cyber Attacks & Cyber Security
+* 11/05/2017 - VPN, Tor, PGP, RSA, SHA - Anonymity + Privacy
+* 18/05/2017 - The Internet of Things
+* 25/05/2017 - Bots
 
 ## June
-* Week 1 - The atom bomb and the information bomb. A study of design.
-* Week 2 - Hypothetical design vernaculars for the post-era.
-* Week 3 - WORKSHOP - Building 3D assets for home and holodeck.
-* Week 4 - WildCard
+* 01/06/2017 - Student Project Check-in
+* 08/06/2017 - TBD
+* 15/06/2017 - TBD
+* 22/06/2017 - TBD
+* 29/06/2017 - Final Presentations
