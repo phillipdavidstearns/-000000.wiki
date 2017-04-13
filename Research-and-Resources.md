@@ -11,3 +11,5 @@ This is where I'll be sharing my research and resources. At the moment, things a
 * Algorithms
 * Digital Fundamentals
 * Security and Privacy
+
+![Enso](https://github.com/phillipdavidstearns/-000000/blob/master/lectureResources/Images/Day%200/0-Enso.jpg?raw=true)
