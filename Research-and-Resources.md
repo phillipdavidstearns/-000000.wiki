@@ -3,6 +3,7 @@ This is where I'll be sharing my research and resources. At the moment, things a
 [#000000 - Resources (Google Docs - Spreadsheet)](https://docs.google.com/spreadsheets/d/11SK6vh8Ivoc_0ITiGAgpqmozJtNqvq2UeHUUCJYUFEk/edit?usp=sharing)
 
 ## A General List of Topics:
+* Digital Dark Age
 * Digital Materiality
 * Digital Materialism
 * Cyber Warfare
