@@ -14,5 +14,3 @@ This is where I'll be sharing my research and resources. At the moment, things a
 
 ## Processing Code:
 * [fourSquares](https://github.com/phillipdavidstearns/-000000/tree/master/lectureResources/1%20(13:04:2017)/Processing/fourSquares) - a demonstration of working in Processing
-
-![Enso](https://github.com/phillipdavidstearns/-000000/blob/master/lectureResources/Images/Day%200/0-Enso.jpg?raw=true)
