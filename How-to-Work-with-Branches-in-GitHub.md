@@ -27,7 +27,7 @@ There was some confusion in class about how we should make changes to the reposi
 ## 9. Continue working with your Branch
 ![Keep working on your branch](https://github.com/phillipdavidstearns/-000000/blob/master/lectureResources/GitHub_Branches_HowTo/BranchesInGitHub_15.png)
 
-* Continue working on your branch and proceed from step 3
+* You can continue making changes to your branch and proceed from **step 3**.
 * Always make sure your Desktop App is set to YOUR branch before making any changes.
 * You should make a habit of updating your branch from the master and syncing any changes.
 
