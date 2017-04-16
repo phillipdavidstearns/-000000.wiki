@@ -96,6 +96,18 @@ Glowing Edges_7.10
 
 >Jennifer in Paradise was the first picture ever to be manipulated using Photoshop. Taken by one of the creators of Photoshop on holiday in the 80s, it depicts his girlfriend on a tropical beach. The photograph was digitized by Kodak in 1987 and supplied with the program. Though synonymous with early versions of Photoshop, the image has since become harder to track down. In Dullaart’s series of prints he loops the image of Jennifer in Paradise though Photoshop’s diverse filters to create effects such as ‘Plastic Wrap’ and ‘Glowing Edges’.
 
+[http://futuregallery.org/constant-dullaart-jennifer-in-paradise/](http://futuregallery.org/constant-dullaart-jennifer-in-paradise/)
+
+#### Daniel Temkin
+
+[http://danieltemkin.com/StraightenedTrees](http://danieltemkin.com/StraightenedTrees)
+
+#### Siebren Versteeg
+
+#### Pixel Sorting
+
+
+
 ### Additional material
 
 >[http://prostheticknowledge.tumblr.com/](http://prostheticknowledge.tumblr.com/)
