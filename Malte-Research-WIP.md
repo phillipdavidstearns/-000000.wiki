@@ -27,15 +27,21 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 #### Upgrade loss
 
 [https://www.google.de/search?q=upgrade+loss&ie=utf-8&oe=utf-8&client=firefox-b-ab&gfe_rd=cr&ei=NW3vWKmwD_TJXu3dpMgP](https://www.google.de/search?q=upgrade+loss&ie=utf-8&oe=utf-8&client=firefox-b-ab&gfe_rd=cr&ei=NW3vWKmwD_TJXu3dpMgP)
+
 [https://customer.io/blog/loss-aversion-upgrade-emails.html](https://customer.io/blog/loss-aversion-upgrade-emails.html)
+
 [https://thenextweb.com/dd/2015/09/03/5-psychology-secrets-for-great-interaction-design/#.tnw_JEKD3LWN](https://thenextweb.com/dd/2015/09/03/5-psychology-secrets-for-great-interaction-design/#.tnw_JEKD3LWN)
+
+[http://forensics.map-base.info/report_1/index_en.shtml](http://forensics.map-base.info/report_1/index_en.shtml)
 
 #### Beeing Predictable
 
 [http://uxmag.com/articles/being-predictable](http://uxmag.com/articles/being-predictable)
 
-#### Predictability
-#### Predictability
-#### Predictability
+[https://books.google.de/books?id=WkVSv__vi4cC&pg=PA214&lpg=PA214&dq=psychology+of+design+predictability&source=bl&ots=wikdqgqE4K&sig=ER0oiqoNKwOZT-NtOoxLeCka1cI&hl=de&sa=X&ved=0ahUKEwiKpKeCtqHTAhVImBoKHcEnDroQ6AEISzAF#v=onepage&q=psychology%20of%20design%20predictability&f=false]( https://books.google.de/books?id=WkVSv__vi4cC&pg=PA214&lpg=PA214&dq=psychology+of+design+predictability&source=bl&ots=wikdqgqE4K&sig=ER0oiqoNKwOZT-NtOoxLeCka1cI&hl=de&sa=X&ved=0ahUKEwiKpKeCtqHTAhVImBoKHcEnDroQ6AEISzAF#v=onepage&q=psychology%20of%20design%20predictability&f=false)
 
+[http://www.cambridge.org/de/academic/subjects/psychology/personality-psychology-and-individual-differences/generating-predictability-institutional-analysis-and-design?format=HB&isbn=9780521851398](http://www.cambridge.org/de/academic/subjects/psychology/personality-psychology-and-individual-differences/generating-predictability-institutional-analysis-and-design?format=HB&isbn=9780521851398)
 
+[http://www.cs.cornell.edu/people/sengers/projects/reflectivedesign/predictability.html](http://www.cs.cornell.edu/people/sengers/projects/reflectivedesign/predictability.html)
+
+### Day 1
