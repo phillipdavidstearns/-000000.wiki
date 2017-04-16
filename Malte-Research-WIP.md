@@ -74,9 +74,9 @@ Environmental readout based image creation?
 
 
 
-## Additional random material found while researching
+### Additional material
 
-[http://prostheticknowledge.tumblr.com/](http://prostheticknowledge.tumblr.com/)
-
+>[http://prostheticknowledge.tumblr.com/](http://prostheticknowledge.tumblr.com/)
+>
 >n. Information that a person does not know, but can access as needed using technology
 Interesting Design/Art Blog
