@@ -54,5 +54,5 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 
 #### Proportional Integral Derivative Algorithm
 
-[https://en.wikipedia.org/wiki/PID_controller#Modifications_to_the_PID_algorithm](https://en.wikipedia.org/wiki/PID_controller#Modifications_to_the_PID_algorithm)
+[https://en.wikipedia.org/wiki/PID_controller](https://en.wikipedia.org/wiki/PID_controller)
 Environmental readout based image creation?
