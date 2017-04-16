@@ -24,8 +24,16 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 
 [http://yksoft1.blogspot.de/2007_08_01_archive.html](http://yksoft1.blogspot.de/2007_08_01_archive.html)
 
-#### Windows
+#### Upgrade loss
 
-#### Windows
+[https://www.google.de/search?q=upgrade+loss&ie=utf-8&oe=utf-8&client=firefox-b-ab&gfe_rd=cr&ei=NW3vWKmwD_TJXu3dpMgP](https://www.google.de/search?q=upgrade+loss&ie=utf-8&oe=utf-8&client=firefox-b-ab&gfe_rd=cr&ei=NW3vWKmwD_TJXu3dpMgP)
+[https://customer.io/blog/loss-aversion-upgrade-emails.html](https://customer.io/blog/loss-aversion-upgrade-emails.html)
+[https://thenextweb.com/dd/2015/09/03/5-psychology-secrets-for-great-interaction-design/#.tnw_JEKD3LWN](https://thenextweb.com/dd/2015/09/03/5-psychology-secrets-for-great-interaction-design/#.tnw_JEKD3LWN)
+
+#### Predictability
+
+#### Predictability
+#### Predictability
+#### Predictability
 
 
