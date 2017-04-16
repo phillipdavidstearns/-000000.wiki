@@ -54,5 +54,9 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 
 #### Proportional Integral Derivative Algorithm
 
+[http://www.expertune.com/tutor.aspx](http://www.expertune.com/tutor.aspx)
+[http://www.expertune.com/artCE87.aspx](http://www.expertune.com/artCE87.aspx)
+[http://www.ni.com/white-paper/3782/en/](http://www.ni.com/white-paper/3782/en/)
 [https://en.wikipedia.org/wiki/PID_controller](https://en.wikipedia.org/wiki/PID_controller)
+
 Environmental readout based image creation?
