@@ -55,8 +55,28 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 #### Proportional Integral Derivative Algorithm
 
 [http://www.expertune.com/tutor.aspx](http://www.expertune.com/tutor.aspx)
+
 [http://www.expertune.com/artCE87.aspx](http://www.expertune.com/artCE87.aspx)
+
 [http://www.ni.com/white-paper/3782/en/](http://www.ni.com/white-paper/3782/en/)
+
 [https://en.wikipedia.org/wiki/PID_controller](https://en.wikipedia.org/wiki/PID_controller)
 
 Environmental readout based image creation?
+
+#### Bargello Quilts
+
+[https://www.craftsy.com/blog/2014/02/what-is-bargello-quilting/](https://www.craftsy.com/blog/2014/02/what-is-bargello-quilting/)
+
+#### Frieder Nake
+
+>Frieder Nake ist ein deutscher Mathematiker, Informatiker und Pionier der Computerkunst.
+
+
+
+## Additional random material found while researching
+
+[http://prostheticknowledge.tumblr.com/](http://prostheticknowledge.tumblr.com/)
+
+>n. Information that a person does not know, but can access as needed using technology
+Interesting Design/Art Blog
