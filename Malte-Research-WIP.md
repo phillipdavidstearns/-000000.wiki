@@ -15,8 +15,8 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 > From Operating to Using
 >
 > MS-DOS removed the effort it took for users to perform every-day functions such as printing and mounting drives before file transfers by loading the functions into memory. Fast-forward 34 years and MS Windows pre-loads a thousand functions that many of us are unaware of because we never had the displeasure of manually operating a computer. We truly are users rather than operators.
-
-[http://www.techdigest.tv/2014/07/guest_post_the.html](http://www.techdigest.tv/2014/07/guest_post_the.html)
+>
+>[http://www.techdigest.tv/2014/07/guest_post_the.html](http://www.techdigest.tv/2014/07/guest_post_the.html)
 
 #### Windows 3.0 Program Manager
 
@@ -49,8 +49,8 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 #### Dijkstra's algorithm
 
 > Dijkstra's algorithm is an algorithm for finding the shortest paths between nodes in a graph, which may represent, for example, road networks. It was conceived by computer scientist Edsger W. Dijkstra in 1956 and published three years later.
-
-[https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)
+>
+>[https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)
 
 #### Proportional Integral Derivative Algorithm
 
@@ -72,7 +72,29 @@ Environmental readout based image creation?
 
 >Frieder Nake ist ein deutscher Mathematiker, Informatiker und Pionier der Computerkunst.
 
+#### Manfred Mohr
 
+>Manfred Mohr ist ein Digitalkunst-Pionier.
+
+[http://www.bitforms.com/mohr/p-499-am2](http://www.bitforms.com/mohr/p-499-am2)
+
+#### Vera Molnar
+
+[http://collections.vam.ac.uk/item/O549052/homage-a-bela-bartok-print-molnar-vera/](http://collections.vam.ac.uk/item/O549052/homage-a-bela-bartok-print-molnar-vera/)
+
+[https://en.wikipedia.org/wiki/B%C3%A9la_Bart%C3%B3k](https://en.wikipedia.org/wiki/B%C3%A9la_Bart%C3%B3k)
+
+#### Cory Arcangel
+
+Snowbunny/Lakes
+
+>Arcangel’s work seeks to interpret and evaluate the technologies prevalent in today’s society. Snowbunny / Lakes (2015) is from a series of screen-based works consisting of pop culture images digitally manipulated to appear with a rippling ‘lake’ effect. Created using a Java applet, a small Internet-based program which uses the Java programming language, the effect was prevalent on personal websites in the late 90s but has been rarely used since and has dated over time.
+
+#### Constant Dullaart
+
+Glowing Edges_7.10
+
+>Jennifer in Paradise was the first picture ever to be manipulated using Photoshop. Taken by one of the creators of Photoshop on holiday in the 80s, it depicts his girlfriend on a tropical beach. The photograph was digitized by Kodak in 1987 and supplied with the program. Though synonymous with early versions of Photoshop, the image has since become harder to track down. In Dullaart’s series of prints he loops the image of Jennifer in Paradise though Photoshop’s diverse filters to create effects such as ‘Plastic Wrap’ and ‘Glowing Edges’.
 
 ### Additional material
 
