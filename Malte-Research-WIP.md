@@ -45,3 +45,14 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 [http://www.cs.cornell.edu/people/sengers/projects/reflectivedesign/predictability.html](http://www.cs.cornell.edu/people/sengers/projects/reflectivedesign/predictability.html)
 
 ### Day 1
+
+#### Dijkstra's algorithm
+
+> Dijkstra's algorithm is an algorithm for finding the shortest paths between nodes in a graph, which may represent, for example, road networks. It was conceived by computer scientist Edsger W. Dijkstra in 1956 and published three years later.
+
+[https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)
+
+#### Proportional Integral Derivative Algorithm
+
+[https://en.wikipedia.org/wiki/PID_controller#Modifications_to_the_PID_algorithm](https://en.wikipedia.org/wiki/PID_controller#Modifications_to_the_PID_algorithm)
+Environmental readout based image creation?
