@@ -30,7 +30,9 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 [https://customer.io/blog/loss-aversion-upgrade-emails.html](https://customer.io/blog/loss-aversion-upgrade-emails.html)
 [https://thenextweb.com/dd/2015/09/03/5-psychology-secrets-for-great-interaction-design/#.tnw_JEKD3LWN](https://thenextweb.com/dd/2015/09/03/5-psychology-secrets-for-great-interaction-design/#.tnw_JEKD3LWN)
 
-#### Predictability
+#### Beeing Predictable
+
+[http://uxmag.com/articles/being-predictable](http://uxmag.com/articles/being-predictable)
 
 #### Predictability
 #### Predictability
