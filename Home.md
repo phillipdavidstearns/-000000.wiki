@@ -10,3 +10,4 @@ Students are encouraged to work with and through the material presented, to eith
 * [Schedule](https://github.com/phillipdavidstearns/-000000/wiki/Schedule)
 * [Resources and Reference Materials](https://github.com/phillipdavidstearns/-000000/wiki/Resources)
 * [Student Projects](https://github.com/phillipdavidstearns/-000000/wiki/Student-Projects)
+* [Course Repository](https://github.com/phillipdavidstearns/-000000)
