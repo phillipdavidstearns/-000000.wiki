@@ -1,11 +1,18 @@
 ## _Stranger Visions_
+
 Heather Dewey-Hagborg
+
 <http://deweyhagborg.com/projects/stranger-visions>
+
 Envisioning the future of DNA Surveillance
 
+
 ## _moc.elgooG_
+
 Heather Dewey-Hagborg
+
 <http://deweyhagborg.com/projects/moc-elgoog>
+
 
 ## _War Zone_
 Nicolas Maigret
