@@ -6,12 +6,13 @@ Envisioning the future of DNA Surveillance<br>
 
 
 ## _moc.elgooG_
-![]()
+![moc.elgooG](http://deweyhagborg.com/content/1-projects/13-moc-elgoog/moc.elgooG.png)
 Heather Dewey-Hagborg<br>
 <http://deweyhagborg.com/projects/moc-elgoog><br>
-Inversion of Google, returning search results in reverse order of popularity<br>
+Inversion of Google, returning search results in reverse order of popularity.<br>
 
 ## _War Zone_
+![War Zone](http://peripheriques.free.fr/blog/files/WAR_ZONE_03.png)
 Nicolas Maigret
 <http://peripheriques.free.fr/blog/index.php?/works/2014-War-Zone/>
 
