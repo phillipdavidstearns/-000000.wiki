@@ -52,20 +52,26 @@ Kyle McDonald<br>
 ![Coversnitch](http://brianhouse.net/works/conversnitch/conversnitch_1.jpg)<br>
 Kyle McDonald & Brian House<br>
 <https://vimeo.com/87564506><br>
-"Conversnitch is a small device that automatically tweets overheard conversations, bridging the gap between (presumed) private physical space and public space online."<https://github.com/brianhouse/Conversnitch>|<https://twitter.com/conversnitch><br>
+"Conversnitch is a small device that automatically tweets overheard conversations, bridging the gap between (presumed) private physical space and public space online." <https://github.com/brianhouse/Conversnitch> |
+ <https://twitter.com/conversnitch><br>
 
 ## _Surveillance Chess_
-!Mediengruppe Bitnik
-<https://wwwwwwwwwwwwwwwwwwwwww.bitnik.org/s/>
+![Surveillance Chess](https://wwwwwwwwwwwwwwwwwwwwww.bitnik.org/media/s/surveillance_chess_london_still_4.jpg)<br>
+!Mediengruppe Bitnik<br>
+<https://wwwwwwwwwwwwwwwwwwwwww.bitnik.org/s/><br>
+"...an art performance for a single recipient: the CCTV operator in his control room."<br>
 	
 ## _Random Darknet Shopper_
-!Mediengruppe Bitnik
-<https://wwwwwwwwwwwwwwwwwwwwww.bitnik.org/r/>
+![Random Darknet Shopper](https://wwwwwwwwwwwwwwwwwwwwww.bitnik.org/media/r/img/thumb/item_15_firecrackers_message_905.png)<br>
+!Mediengruppe Bitnik<br>
+<https://wwwwwwwwwwwwwwwwwwwwww.bitnik.org/r/><br>
+"The Random Darknet Shopper is an automated online shopping bot which we provide with a budget of $100 in Bitcoins per week. Once a week the bot goes shopping in the deep web where it randomly chooses and purchases one item and has it mailed directly to the exhibition space. Once the items arrive they are unpacked and displayed, each new object adding to a landscape of traded goods from the Darknet."<br>
 
 ## _Delivery for Mr. Assange_
-!Mediengruppe Bitnik
-<https://wwwwwwwwwwwwwwwwwwwwww.bitnik.org/assange/>
-"The parcel was a REAL_WORLD_PING, a SYSTEM_TEST, inserted into a highly tense diplomatic crisis."
+![Delivery for Mr. Assang](https://wwwwwwwwwwwwwwwwwwwwww.bitnik.org/public/ASSANGE/2013/01/17/20130117132726.jpg)<br>
+!Mediengruppe Bitnik<br>
+<https://wwwwwwwwwwwwwwwwwwwwww.bitnik.org/assange/><br>
+"The parcel was a REAL_WORLD_PING, a SYSTEM_TEST, inserted into a highly tense diplomatic crisis."<br>
 
 ## _Dark Content_
 Eva and Franco Mattes
