@@ -1,5 +1,5 @@
 ## _Stranger Visions_
-![]()
+![stranger visions by heather dewey-hagborg](http://deweyhagborg.com/content/1-projects/5-stranger-visions/img_2398-2.jpg)<br>
 Heather Dewey-Hagborg<br>
 <http://deweyhagborg.com/projects/stranger-visions><br>
 Envisioning the future of DNA Surveillance<br>
