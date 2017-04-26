@@ -74,9 +74,10 @@ Kyle McDonald & Brian House<br>
 "The parcel was a REAL_WORLD_PING, a SYSTEM_TEST, inserted into a highly tense diplomatic crisis."<br>
 
 ## _Dark Content_
-Eva and Franco Mattes
-<http://0100101110101101.org/dark-content/>
-Content Mediators
+![Dark Content](http://0100101110101101.org/blog/wp-content/uploads/dark-content-ep.4-exhib-carroll-fletcher-detail-1024x683.jpg)<br>
+Eva and Franco Mattes<br>
+<http://0100101110101101.org/dark-content/><br>
+"A series of videos about internet content moderators: the extraordinarily significant, yet elusive, individuals who determine how much breast is too much breast for Instagram, or are tasked with scrubbing photos of Osama bin Laden from search engines."<br>
 
 ## _Can You Hear Me?_
 Christoph Wachter & Mathias Jud
