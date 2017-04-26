@@ -4,21 +4,23 @@ Heather Dewey-Hagborg<br>
 <http://deweyhagborg.com/projects/stranger-visions><br>
 Envisioning the future of DNA Surveillance<br>
 
-
 ## _moc.elgooG_
-![moc.elgooG](http://deweyhagborg.com/content/1-projects/13-moc-elgoog/moc.elgooG.png)
+![moc.elgooG](http://deweyhagborg.com/content/1-projects/13-moc-elgoog/moc.elgooG.png)<br>
 Heather Dewey-Hagborg<br>
 <http://deweyhagborg.com/projects/moc-elgoog><br>
 Inversion of Google, returning search results in reverse order of popularity.<br>
 
 ## _War Zone_
-![War Zone](http://peripheriques.free.fr/blog/files/WAR_ZONE_03.png)
-Nicolas Maigret
-<http://peripheriques.free.fr/blog/index.php?/works/2014-War-Zone/>
+![War Zone](http://peripheriques.free.fr/blog/files/WAR_ZONE_03.png)<br>
+Nicolas Maigret<br>
+<http://peripheriques.free.fr/blog/index.php?/works/2014-War-Zone/><br>
+"In this video work based on historical facts, the artist reconstitutes three missile trajectories with a subjective camera angle using Google Earth."<br>
 
 ## _The Pirate Cinema_
-Nicolas Maigret
-<http://peripheriques.free.fr/blog/index.php?/works/2012-the-pirate-cinema-/>
+![The Pirate Cinema](http://peripheriques.free.fr/blog/index.php?/works/2012-the-pirate-cinema-/)<br>
+Nicolas Maigret<br>
+<http://peripheriques.free.fr/blog/index.php?/works/2012-the-pirate-cinema-/><br>
+"In the context of omnipresent telecommunications surveillance, “The Pirate Cinema” makes the hidden activity and geography of Peer-to-Peer file sharing visible."<br>
 
 ## _ADMXI_
 RYBN
