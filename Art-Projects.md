@@ -17,20 +17,23 @@ Nicolas Maigret<br>
 "In this video work based on historical facts, the artist reconstitutes three missile trajectories with a subjective camera angle using Google Earth."<br>
 
 ## _The Pirate Cinema_
-![The Pirate Cinema](http://peripheriques.free.fr/blog/index.php?/works/2012-the-pirate-cinema-/)<br>
+![The Pirate Cinema](http://peripheriques.free.fr/blog/files/The_Pirate_Cinema_1.jpg)<br>
 Nicolas Maigret<br>
 <http://peripheriques.free.fr/blog/index.php?/works/2012-the-pirate-cinema-/><br>
 "In the context of omnipresent telecommunications surveillance, “The Pirate Cinema” makes the hidden activity and geography of Peer-to-Peer file sharing visible."<br>
 
 ## _ADMXI_
-RYBN
-<http://194.145.208.139/ANTI/ADMXI/>
-Experimental Trading Algorithms
+![ADMXI](http://194.145.208.139/ANTI/ADMXI/illustrationGann.jpg)<br>
+RYBN<br>
+<http://194.145.208.139/ANTI/ADMXI/><br>
+Experimental Trading Algorithms<br>
 
 ## _General Intellect_
-James Coupe
-<http://jamescoupe.com/?p=2093>
-Affect
+![General Intellect](http://jamescoupe.com/wp-content/uploads/2017/01/2.png)<br>
+James Coupe<br>
+<http://jamescoupe.com/?p=2093><br>
+"General Intellect is a multi-channel video installation that generates narratives from video files produced by an online micro-labour force, via Amazon’s Mechanical Turk (mTurk) service. "<br>
+
 
 ## _US+_
 Lauren McCarthy + Kyle McDonald
