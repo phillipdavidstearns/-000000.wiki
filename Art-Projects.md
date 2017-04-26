@@ -1,0 +1,114 @@
+## _Stranger Visions_
+Heather Dewey-Hagborg
+<http://deweyhagborg.com/projects/stranger-visions>
+Envisioning the future of DNA Surveillance
+
+## _moc.elgooG_
+Heather Dewey-Hagborg
+<http://deweyhagborg.com/projects/moc-elgoog>
+
+## _War Zone_
+Nicolas Maigret
+<http://peripheriques.free.fr/blog/index.php?/works/2014-War-Zone/>
+
+## _The Pirate Cinema_
+Nicolas Maigret
+<http://peripheriques.free.fr/blog/index.php?/works/2012-the-pirate-cinema-/>
+
+## _ADMXI_
+RYBN
+<http://194.145.208.139/ANTI/ADMXI/>
+Experimental Trading Algorithms
+
+## _General Intellect_
+James Coupe
+<http://jamescoupe.com/?p=2093>
+Affect
+
+## _US+_
+Lauren McCarthy + Kyle McDonald
+<http://lauren-mccarthy.com/us>
+Affect
+
+## _People Staring At Computers_
+Kyle McDonald
+<https://vimeo.com/groups/openframeworks/videos/25958231>
+Affect
+
+## _Conversnitch_
+Kyle McDonald
+<https://vimeo.com/87564506>
+Surveillance/Labor
+
+## _Surveillance Chess_
+!Mediengruppe Bitnik
+<https://wwwwwwwwwwwwwwwwwwwwww.bitnik.org/s/>
+	
+## _Random Darknet Shopper_
+!Mediengruppe Bitnik
+<https://wwwwwwwwwwwwwwwwwwwwww.bitnik.org/r/>
+
+## _Delivery for Mr. Assange_
+!Mediengruppe Bitnik
+<https://wwwwwwwwwwwwwwwwwwwwww.bitnik.org/assange/>
+"The parcel was a REAL_WORLD_PING, a SYSTEM_TEST, inserted into a highly tense diplomatic crisis."
+
+## _Dark Content_
+Eva and Franco Mattes
+<http://0100101110101101.org/dark-content/>
+Content Mediators
+
+## _Can You Hear Me?_
+Christoph Wachter & Mathias Jud
+<https://canyouhearme.de/web/>
+Wonder if it worked?
+
+## _Autonomous Trap 001_
+James Bridle
+<http://shorttermmemoryloss.com/portfolio/project/autonomous-trap-001/>
+Does it need to work?
+
+## _welcome.js_
+James Bridle
+<http://shorttermmemoryloss.com/portfolio/project/welcomejs/>
+cute
+
+## _Every CCTV Camera_
+James Bridle
+<http://shorttermmemoryloss.com/portfolio/project/every-cctv-camera/>
+	
+## _Dronestagram_
+James Bridle
+<http://shorttermmemoryloss.com/portfolio/project/dronestagram/>
+related: <http://metadata.joshbegley.com/>
+
+## _Loophole for All_
+Paolo Cirio
+<https://paolocirio.net/work/loophole-for-all/>
+	
+## _Google Will Eat Itself_
+Paolo Cirio
+<http://www.googlewilleatitself.com/>
+fun idea but points to a kind of futility
+
+## _optimization of parenting, part 2_
+Addie Wagenknecht
+<http://www.placesiveneverbeen.com/details/optimization-of-parenting-part-2>
+	
+## _data and dragons_
+Addie Wagenknecht
+<http://www.placesiveneverbeen.com/details/data-and-dragons>
+	
+## _Dolmen_
+Mario De Vega
+<http://portfolio.mariodevega.info/F041>
+Listening station for telecommunications radio frequencies
+
+## _Satellite Tracking_
+Victor Mazon
+<http://victormazon.com/wrks/sound/>
+Need to get better documentation from him!
+
+## _The Lie Machine_
+Jamie Allen
+<http://www.jamieallen.com/the-lie-machine/>
