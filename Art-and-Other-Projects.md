@@ -26,7 +26,7 @@ Nicolas Maigret<br>
 ![ADMXI](http://194.145.208.139/ANTI/ADMXI/illustrationGann.jpg)<br>
 RYBN<br>
 <http://194.145.208.139/ANTI/ADMXI/><br>
-Experimental Trading Algorithms<br>
+"ADM XI is an independent research platform for experimental algorithmic trading engineering. The novelty and the singularity of its approach lays on the exploitation of the artist legendary vision and know-how, to create innovative and counter-intuitive strategies of investment and speculation. These uncanny strategies challenge the neoclassical economics dogma. The platform gave birth to a collection of heretic, irrational and experimental operating trading algorithms. These algorithms are released to compete with each other on a marketplace hosted and organized by RYBN.ORG."<br>
 
 ## _General Intellect_
 ![General Intellect](http://jamescoupe.com/wp-content/uploads/2017/01/2.png)<br>
@@ -42,9 +42,11 @@ Lauren McCarthy + Kyle McDonald<br>
 "us+ is a google hangout video chat app that uses audio, facial expression, and linguistic analysis to optimize conversations based on the Linguistic Inquiry Word Count (LIWC) database, and the concept of Linguistic Style Matching (LSM). The app displays a visualization, provides pop up notifications to each participant, and takes actions (like auto-muting) when the conversation gets out of balance."<br>
 
 ## _People Staring At Computers_
-Kyle McDonald
-<https://vimeo.com/groups/openframeworks/videos/25958231>
-Affect
+![People Staring at Computers](https://github.com/phillipdavidstearns/-000000/blob/master/lectureResources/Images/Wiki/PeopleStaringAtComputers.png)<br>
+Kyle McDonald<br>
+<https://vimeo.com/groups/openframeworks/videos/25958231><br>
+"A photographic intervention. Custom app installed around NYC computer stores, taking a picture each minute and uploading it. Photos exhibited on site, full screen, on every computer."<br>
+
 
 ## _Conversnitch_
 Kyle McDonald
