@@ -1,16 +1,15 @@
 ## _Stranger Visions_
-
+![]()
 Heather Dewey-Hagborg<br>
 <http://deweyhagborg.com/projects/stranger-visions><br>
 Envisioning the future of DNA Surveillance<br>
 
 
 ## _moc.elgooG_
-
-Heather Dewey-Hagborg
-
-<http://deweyhagborg.com/projects/moc-elgoog>
-
+![]()
+Heather Dewey-Hagborg<br>
+<http://deweyhagborg.com/projects/moc-elgoog><br>
+Inversion of Google, returning search results in reverse order of popularity<br>
 
 ## _War Zone_
 Nicolas Maigret
