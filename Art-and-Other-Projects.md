@@ -80,9 +80,10 @@ Eva and Franco Mattes<br>
 "A series of videos about internet content moderators: the extraordinarily significant, yet elusive, individuals who determine how much breast is too much breast for Instagram, or are tasked with scrubbing photos of Osama bin Laden from search engines."<br>
 
 ## _Can You Hear Me?_
-Christoph Wachter & Mathias Jud
-<https://canyouhearme.de/web/>
-Wonder if it worked?
+![Can You Hear Me](https://canyouhearme.de/web/cyhm/images/antennas-pp.jpg)<br>
+Christoph Wachter & Mathias Jud<br>
+<https://canyouhearme.de/web/><br>
+"Improvised antennas are standing on the roof of the Academy of Arts at Pariser Platz, just between the listening post of the US Embassy and the British Embassy. From here, past the Reichstag and the Chancellery to the antennas at the Swiss Embassy, and further on to the system on the roof of the Academy of Arts on Hanseatenweg, Christoph Wachter and Mathias Jud have built a mesh network."<br>
 
 ## _Autonomous Trap 001_
 James Bridle
