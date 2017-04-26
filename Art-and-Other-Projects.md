@@ -36,9 +36,10 @@ James Coupe<br>
 
 
 ## _US+_
-Lauren McCarthy + Kyle McDonald
-<http://lauren-mccarthy.com/us>
-Affect
+![US+](https://raw.githubusercontent.com/phillipdavidstearns/-000000/937c9125159856d19d0502a4968c091e5e867232/lectureResources/Images/Wiki/US%2B.png)<br>
+Lauren McCarthy + Kyle McDonald<br>
+<http://lauren-mccarthy.com/us><br>
+"us+ is a google hangout video chat app that uses audio, facial expression, and linguistic analysis to optimize conversations based on the Linguistic Inquiry Word Count (LIWC) database, and the concept of Linguistic Style Matching (LSM). The app displays a visualization, provides pop up notifications to each participant, and takes actions (like auto-muting) when the conversation gets out of balance."<br>
 
 ## _People Staring At Computers_
 Kyle McDonald
@@ -122,3 +123,9 @@ Need to get better documentation from him!
 ## _The Lie Machine_
 Jamie Allen
 <http://www.jamieallen.com/the-lie-machine/>
+
+## _AdNauseam_
+![AdNauseam](https://adnauseam.io/img/screenshots@2x.png)
+Daniel C. Howe, Moushon Zer-Aviv, Helen Nissinbaum
+<https://adnauseam.io/>
+"AdNauseam is a free browser extension designed to obfuscate browsing data and protect users from tracking by advertising networks. At the same time, AdNauseam serves as a means of amplifying users' discontent with advertising networks that disregard privacy and facilitate bulk surveillance agendas."
