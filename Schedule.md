@@ -3,7 +3,7 @@ This schedule is still unfolding. The current list represents the topics I was i
 ## April
 * 06/04/2017 - [Introduction to the Digital Dark Age - A Story of Zero](https://github.com/phillipdavidstearns/-000000/blob/master/lectureResources/0%20(06:04:2017)/%23000000-0.key)
 * 13/04/2017 - [Ghosts in the Machine? - An overview of Algorithms](https://github.com/phillipdavidstearns/-000000/blob/master/lectureResources/1%20(13:04:2017)/%23000000-1.key)
-* 27/04/2017 - Student Project Check-in - Introduction to modern Malware 
+* 27/04/2017 - Student Project Check-in - Art and News
 
 
 ## May
