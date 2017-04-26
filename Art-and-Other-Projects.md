@@ -49,9 +49,10 @@ Kyle McDonald<br>
 
 
 ## _Conversnitch_
-Kyle McDonald
-<https://vimeo.com/87564506>
-Surveillance/Labor
+![Coversnitch](http://brianhouse.net/works/conversnitch/conversnitch_1.jpg)<br>
+Kyle McDonald & Brian House<br>
+<https://vimeo.com/87564506><br>
+"Conversnitch is a small device that automatically tweets overheard conversations, bridging the gap between (presumed) private physical space and public space online."<https://github.com/brianhouse/Conversnitch>|<https://twitter.com/conversnitch><br>
 
 ## _Surveillance Chess_
 !Mediengruppe Bitnik
