@@ -127,7 +127,7 @@ Jamie Allen
 <http://www.jamieallen.com/the-lie-machine/>
 
 ## _AdNauseam_
-![AdNauseam](https://adnauseam.io/img/screenshots@2x.png)
-Daniel C. Howe, Moushon Zer-Aviv, Helen Nissinbaum
-<https://adnauseam.io/>
-"AdNauseam is a free browser extension designed to obfuscate browsing data and protect users from tracking by advertising networks. At the same time, AdNauseam serves as a means of amplifying users' discontent with advertising networks that disregard privacy and facilitate bulk surveillance agendas."
+![AdNauseam](https://adnauseam.io/img/screenshots@2x.png)<br>
+Daniel C. Howe, Moushon Zer-Aviv, Helen Nissinbaum<br>
+<https://adnauseam.io/><br>
+"AdNauseam is a free browser extension designed to obfuscate browsing data and protect users from tracking by advertising networks. At the same time, AdNauseam serves as a means of amplifying users' discontent with advertising networks that disregard privacy and facilitate bulk surveillance agendas."<br>
