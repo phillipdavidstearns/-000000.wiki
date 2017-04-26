@@ -1,10 +1,8 @@
 ## _Stranger Visions_
 
-Heather Dewey-Hagborg
-
-<http://deweyhagborg.com/projects/stranger-visions>
-
-Envisioning the future of DNA Surveillance
+Heather Dewey-Hagborg<br>
+<http://deweyhagborg.com/projects/stranger-visions><br>
+Envisioning the future of DNA Surveillance<br>
 
 
 ## _moc.elgooG_
