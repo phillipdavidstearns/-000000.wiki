@@ -10,6 +10,13 @@ later i tried to convert pictures into .mp3s and played around with the sound pi
 # 02_using glitches as graphical element
 
 ## 02.1 glitchart / vaporwave
+same inspirations, different outcome, but still the same._wip
+
+
+[(instead of reading about why vaporwave-art sucks, listen to a vaporwave classic)](https://www.youtube.com/watch?v=unN7QvSWSTo)
+
+
+https://www.youtube.com/watch?v=unN7QvSWSTo
 ### 02.1.1 memewave
 #### 02.1.1.1 simpsonswave
 [(if you came this far, you also can click this link)](https://www.youtube.com/watch?v=8AAjOpG5gAI)
