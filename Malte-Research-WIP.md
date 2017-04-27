@@ -27,6 +27,7 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 ![](https://www.dropbox.com/s/fy2crb0vw6ebjf7/3windows31_14-11344058.jpg?raw=1)
 
 ![](https://www.dropbox.com/s/cctgtep5rg15ggn/4pbplus01.gif?raw=1)
+
 ![](https://www.dropbox.com/s/h37nogc9bnwququ/41screenshot.png?raw=1)
 [http://yksoft1.blogspot.de/2007_08_01_archive.html](http://yksoft1.blogspot.de/2007_08_01_archive.html)
 
