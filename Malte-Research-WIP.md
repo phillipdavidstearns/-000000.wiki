@@ -43,7 +43,7 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 
 >The Psychology of Upgrade Emails: Make Something to Lose
 >
->Not wanting to let go of what you think is yours is a powerful emotion. That feeling of resistance and protest of >“it’s mine!” bends the rational decision-making process. This is called loss aversion
+>Not wanting to let go of what you think is yours is a powerful emotion. That feeling of resistance and protest of “it’s mine!” bends the rational decision-making process. This is called loss aversion
 >
 >[https://customer.io/blog/loss-aversion-upgrade-emails.html](https://customer.io/blog/loss-aversion-upgrade-emails.html)
 
@@ -52,16 +52,16 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 
 >The Science Behind How to Win Influence and Persuade Subscribers
 >
->Reciprocity
+>Reciprocity / 
 >When somebody does something nice for you, you want to return the favor.
 >
->Commitment and Consistency
+>Commitment and Consistency / 
 >Once people make a choice, they’re motivated to stick to that stance because they want to appear consistent.
 >
->Social Proof
+>Social Proof / 
 >Monkey say, monkey do — especially when you want to fit in with a certain community or culture.
 >
->Liking
+>Liking / 
 >If you like me, you’re more likely to say yes to me.
 >
 >[https://customer.io/blog/psychology-persuasion-marketing.html](https://customer.io/blog/psychology-persuasion-marketing.html)
@@ -78,10 +78,10 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 #### Beeing Predictable
 
 >Meeting or matching user expectations, whether in an initial experience or a repeat one, relies on successfully matching the customer’s mental model.
+>
+>[http://uxmag.com/articles/being-predictable](http://uxmag.com/articles/being-predictable)
 
-[http://uxmag.com/articles/being-predictable](http://uxmag.com/articles/being-predictable)
-
-[https://books.google.de/books?id=WkVSv__vi4cC&pg=PA214&lpg=PA214&dq=psychology+of+design+predictability&source=bl&ots=wikdqgqE4K&sig=ER0oiqoNKwOZT-NtOoxLeCka1cI&hl=de&sa=X&ved=0ahUKEwiKpKeCtqHTAhVImBoKHcEnDroQ6AEISzAF#v=onepage&q=psychology%20of%20design%20predictability&f=false]( https://books.google.de/books?id=WkVSv__vi4cC&pg=PA214&lpg=PA214&dq=psychology+of+design+predictability&source=bl&ots=wikdqgqE4K&sig=ER0oiqoNKwOZT-NtOoxLeCka1cI&hl=de&sa=X&ved=0ahUKEwiKpKeCtqHTAhVImBoKHcEnDroQ6AEISzAF#v=onepage&q=psychology%20of%20design%20predictability&f=false)
+[https://books.google.de/books?id=WkVSv__vi4cC&pg=PA214&lpg=PA214&dq=psychology+of+design+predictability&source=bl&ots=wikdqgqE4K&sig=ER0oiqoNKwOZT-NtOoxLeCka1cI&hl=de&sa=X&ved=0ahUKEwiKpKeCtqHTAhVImBoKHcEnDroQ6AEISzAF#v=onepage&q=psychology%20of%20design%20predictability&f=false]( Buch: Generate Predictability)
 
 [http://www.cambridge.org/de/academic/subjects/psychology/personality-psychology-and-individual-differences/generating-predictability-institutional-analysis-and-design?format=HB&isbn=9780521851398](http://www.cambridge.org/de/academic/subjects/psychology/personality-psychology-and-individual-differences/generating-predictability-institutional-analysis-and-design?format=HB&isbn=9780521851398)
 
