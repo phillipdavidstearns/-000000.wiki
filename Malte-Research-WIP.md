@@ -30,6 +30,7 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 
 ![](https://www.dropbox.com/s/h37nogc9bnwququ/41screenshot.png?raw=1)
 [http://yksoft1.blogspot.de/2007_08_01_archive.html](http://yksoft1.blogspot.de/2007_08_01_archive.html)
+[Google Übersetzer Link](https://translate.google.de/translate?hl=de&sl=zh-CN&tl=en&u=http%3A%2F%2Fyksoft1.blogspot.de%2F2007_08_01_archive.html)
 
 #### Upgrade loss
 
