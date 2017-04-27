@@ -6,6 +6,14 @@ Today, the wikipedia has more or less synthesized a common understanding of the 
 
 The predominant concern is in a future hypothetical condition. My hypothesis is that this concern with future data loss is incomplete and that data loss is not simply a matter of failing to preserve a record, but in some instances, the inability to capture a record to begin with. Beyond that, it's not simply a matter of record making or being disconnected from knowledge in the future. A key feature of the Dark Ages in medieval times was simply a lack of access to knowledge. This may have been a loss of written record, but today we are faced with a range of scenarios preventing access to knowledge. Having information is not simply enough. In the following notes, I'll attempt to compile the current boundary of our understanding of what the Digital Dark Age is and attempt to extend that understanding to include a growing number of actants limiting access to, the production and the distribution of, and the preservation of knowledge.
 
+I'm beginning to compile a list of core issues contributing to an extended set of concerns regarding the Digital Dark Age:
+* Media Literacy
+* Access to Information Technologies
+* Access to Information
+* Net Neutrality
+
+In the field of media literacy, individuals should have a basic grasp of the foundation of computational concepts especially as it pertains to their relationship to algorithms. The future is here, but it hasn't been equally distributed across society. Those who do not have access to information technologies are at an increasing disadvantage to corporate, government, and other organizational or institutional structures that have. Access to information comes down to two forms, direct lack of access, or indirect lack as a result of not having the proper tools for accessing the contents of information. This is akin to having access to a million titles, but without the assistance of a searchable catalog system (manual or otherwise). Net Neutrality is an issue that is alive today in the US. At present, the internet is treated as a public utility, meaning that ISP and telecommunications companies could not charge different rates for tiered access to the infrastructure they provide. There is a real possibility that this designation as a public utility will be stripped by the Legislative branch, there by allowing telecommunications companies to setup tiered access to the internet infrastructure. The most important side effect is that these corporation will be able to effectively limit or determine through cost structuring the accessibility of information, or to put it another way, free speech.
+
 ***
 
 ### Notes from: [A Digital Dark Ages? Challenges in the Preservation of Electronic Information](https://archive.ifla.org/IV/ifla63/63kuny1.pdf) by [Terry Kuny](http://kuny.ca/blogs/about/) - last revised August 27, 1997
@@ -53,9 +61,19 @@ Kuny's essay is predominantly aimed at issues of preservation. In the 20 years s
 
 ### Notes from: [Escaping the Digital Dark Age]() by Stewart Brand - Published in Library Journal - vol. 124. Issue 2, p46-49. - February, 1999.
 
+Stewart Brand isn't a very scholarly writer and his thoughts seem a bit disjunct. This essay comes off as a bit more like expanded bullet points than any coherent definition of a problem or formulation of a particular framework to approach an evolving notion of the Digital Dark Age. He does have some interesting points to contribute:
+
 >"Hillis suggests, we are now in a period that may be a maddening blank to future historians--a Dark Age--because nearly all of our art, science, news, and other records are being created and stored on media that we know can't outlast even our own lifetimes."
 
+>"Loss of cultural memory has become the price of staying perfectly current."
+
+>"We can now store, search, and cross-correlate literally everything. In fact, according to estimates by Bellcore's Michael Lesk, who calculated the total amount of data there is in the whole world, storage has now surpassed data, probably permanently. There is more room to store stuff than there is stuff to store. We need never again throw anything away."
+
+This is a pretty broad claim that requires looking into. I suspect there is only some truth to this and his claims are distorted, failing to take into consideration that as storage capacity increases, it follow the demand of our data usage needs. As media formats and distribution networks support higher bandwidth media objects, the storage needs for producing and archiving also increase, thus driving a demand for more storage. It's a dynamic resulting in a positive feedback loop, not some fixed condition as Brand seems to suggest. 
+
 >"If raw data can be kept accessible as well as stored, history will become a different discipline, closer to a science, because it can use marketers' data-mining techniques to detect patterns hidden in the data. You could fast-forward history, tease out correlated trends, zoom in on particular moments."
+
+There is more about a virtual-reality experiment that I need to look into.
 
 ***
 
