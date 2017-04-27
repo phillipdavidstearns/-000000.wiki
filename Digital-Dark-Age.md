@@ -1,4 +1,3 @@
-![](https://github.com/phillipdavidstearns/-000000/blob/master/lectureResources/Images/Day%202/Arpanet_logical_map_march_1977.png?raw=true)<br>
 At the moment, these are only research notes from documents addressing the notion of the Digital Dark Age. The term is pre existing and so far can be traced back to 1997 in with the writing of Terry Kuny. More recently, New York radio station WNYC did a feature story on the Digital Dark Age in June of 2015, following a [widely covered warning by Google Vice President Vint Cert](http://www.npr.org/sections/thetwo-way/2015/02/13/386000092/internet-pioneer-warns-our-era-could-become-the-digital-dark-ages).
 
 Today, the wikipedia has more or less synthesized a common understanding of the term:
