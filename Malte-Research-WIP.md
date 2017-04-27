@@ -77,6 +77,8 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 
 #### Beeing Predictable
 
+>Meeting or matching user expectations, whether in an initial experience or a repeat one, relies on successfully matching the customer’s mental model.
+
 [http://uxmag.com/articles/being-predictable](http://uxmag.com/articles/being-predictable)
 
 [https://books.google.de/books?id=WkVSv__vi4cC&pg=PA214&lpg=PA214&dq=psychology+of+design+predictability&source=bl&ots=wikdqgqE4K&sig=ER0oiqoNKwOZT-NtOoxLeCka1cI&hl=de&sa=X&ved=0ahUKEwiKpKeCtqHTAhVImBoKHcEnDroQ6AEISzAF#v=onepage&q=psychology%20of%20design%20predictability&f=false]( https://books.google.de/books?id=WkVSv__vi4cC&pg=PA214&lpg=PA214&dq=psychology+of+design+predictability&source=bl&ots=wikdqgqE4K&sig=ER0oiqoNKwOZT-NtOoxLeCka1cI&hl=de&sa=X&ved=0ahUKEwiKpKeCtqHTAhVImBoKHcEnDroQ6AEISzAF#v=onepage&q=psychology%20of%20design%20predictability&f=false)
