@@ -9,18 +9,7 @@ later i tried to convert pictures into .mp3s and played around with the sound th
 
 # 02_using glitches as graphical element
 
-## 02.1 glitchart / vaporwave
-same inspirations, different outcome, but still the same._wip
-
-
-[(instead of reading about why vaporwave-art sucks, listen to a vaporwave classic)](https://www.youtube.com/watch?v=unN7QvSWSTo)
-
-### 02.1.1 memewave
-#### 02.1.1.1 simpsonswave
-[(i wish i was at home and watching bad copied simpsons tapes, looped with remixed 80s music)](https://www.youtube.com/watch?v=8AAjOpG5gAI)
-
-
-?_techniques_?
+# 02.1_?_techniques_?
 
 -by hand (accidents will happen)
 >interrupting save process on purpose
@@ -33,6 +22,17 @@ same inspirations, different outcome, but still the same._wip
 
 ever played a picture as a sound? ever tried to integrate a picture into sound?
 ![caturday](https://github.com/phillipdavidstearns/-000000/blob/master/cats%20in%20music%20file.jpg)
+
+## 02.1 glitchart / vaporwave
+same inspirations, different outcome, but still the same._wip
+
+
+[(instead of reading about why vaporwave-art sucks, listen to a vaporwave classic)](https://www.youtube.com/watch?v=unN7QvSWSTo)
+
+### 02.1.1 memewave
+#### 02.1.1.1 simpsonswave
+[(i wish i was at home and watching bad copied simpsons tapes, looped with remixed 80s music)](https://www.youtube.com/watch?v=8AAjOpG5gAI)
+
 
 # 03_authenticity vs aesthetic
 
