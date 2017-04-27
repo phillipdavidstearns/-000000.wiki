@@ -47,6 +47,7 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 >
 >[https://customer.io/blog/loss-aversion-upgrade-emails.html](https://customer.io/blog/loss-aversion-upgrade-emails.html)
 
+
 ![](https://www.dropbox.com/s/o6f8wtwmh5r2uev/51persuasive_donuts.jpg?raw=1)
 
 >The Science Behind How to Win Influence and Persuade Subscribers
@@ -65,8 +66,11 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 >
 >[https://customer.io/blog/psychology-persuasion-marketing.html](https://customer.io/blog/psychology-persuasion-marketing.html)
 
+
 ![](https://www.dropbox.com/s/lk8wfzm7binwv75/61.png?raw=1)
+
 ![](https://www.dropbox.com/s/dn86e0p78xlkwcm/62.png?raw=1)
+
 ![](https://www.dropbox.com/s/pd4y2x3yqv00me0/63.png?raw=1)
 
 [http://forensics.map-base.info/report_1/index_en.shtml](http://forensics.map-base.info/report_1/index_en.shtml)
