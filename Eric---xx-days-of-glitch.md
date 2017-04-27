@@ -1,0 +1,17 @@
+**xx days of glitch**
+
+# 01_introduction
+glitchart is an overused word for unaesthetic graphic experiments - so i tried it myself. unknowningly. 
+
+the first time was around 2009 or 2010: i began with the easy way: converting .jpgs into .txt and played with the underlying "code". this happened by pure accident: i actually tried to hide an .mp3 in a .jpg as a "shielded" way to hide "subliminal" messages across a board over at 4chan or reddit. minutes later I had a glitched picture, something I hadn't seen since i tried to copy old pictures from a cd-r of a friend. so experienced first hand data degradation because of my own stupidity. 
+
+later i tried to convert pictures into .mp3s and played around with the sound pictures create (spoiler: it sounds like japanese hardcore noise i. e.: merzbow or masonna). as of then you're able to open the .mp3 in your favorite sound program and loop/distort/fade the sound. convert the .mp3 back into a picture and *surprise*: you've made yourself some mighty fine glitchart.
+
+# 02_using glitches as graphical element
+
+
+# 03_authenticity vs aesthetic
+
+# 04_inspirations
+
+# 05_projects
