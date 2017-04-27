@@ -10,5 +10,7 @@ History only ends if we want it to, and the desire for something to end is to be
 
 By digital objects, Kuny refers to a concept similar to that of Lev Manovich’s New Media Object. This is not only to refer to electronic records or texts but to the whole complex ecology of digital media and multimodal  multimedia. Kuny also posits that we are presently in digital Dark Ages. Here is a summary of his observations leading to his assessment:
 
-> * asdfasd
+> * "Enormous amounts of digital information are already lost forever... Many large data-sets in governments and
+universities world-wide have been made obsolete by changing technologies."
+> * "asdfasdfa"
 
