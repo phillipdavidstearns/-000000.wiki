@@ -81,15 +81,27 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 >
 >[http://uxmag.com/articles/being-predictable](http://uxmag.com/articles/being-predictable)
 
-[https://books.google.de/books?id=WkVSv__vi4cC&pg=PA214&lpg=PA214&dq=psychology+of+design+predictability&source=bl&ots=wikdqgqE4K&sig=ER0oiqoNKwOZT-NtOoxLeCka1cI&hl=de&sa=X&ved=0ahUKEwiKpKeCtqHTAhVImBoKHcEnDroQ6AEISzAF#v=onepage&q=psychology%20of%20design%20predictability&f=false]( Buch: Generate Predictability)
+[https://books.google.de/books?id=WkVSv__vi4cC&pg=PA214&lpg=PA214&dq=psychology+of+design+predictability&source=bl&ots=wikdqgqE4K&sig=ER0oiqoNKwOZT-NtOoxLeCka1cI&hl=de&sa=X&ved=0ahUKEwiKpKeCtqHTAhVImBoKHcEnDroQ6AEISzAF#v=onepage&q=psychology%20of%20design%20predictability&f=false](https://books.google.de/books?id=WkVSv__vi4cC&pg=PA214&lpg=PA214&dq=psychology+of+design+predictability&source=bl&ots=wikdqgqE4K&sig=ER0oiqoNKwOZT-NtOoxLeCka1cI&hl=de&sa=X&ved=0ahUKEwiKpKeCtqHTAhVImBoKHcEnDroQ6AEISzAF#v=onepage&q=psychology%20of%20design%20predictability&f=false)
 
 [http://www.cambridge.org/de/academic/subjects/psychology/personality-psychology-and-individual-differences/generating-predictability-institutional-analysis-and-design?format=HB&isbn=9780521851398](http://www.cambridge.org/de/academic/subjects/psychology/personality-psychology-and-individual-differences/generating-predictability-institutional-analysis-and-design?format=HB&isbn=9780521851398)
 
-[http://www.cs.cornell.edu/people/sengers/projects/reflectivedesign/predictability.html](http://www.cs.cornell.edu/people/sengers/projects/reflectivedesign/predictability.html)
+>Predictability is a quality both imposed upon technology and imposed by technology. Predictability, as a feature of technology, allows users to make judgments about future interactions with that technology. As a product of technology, it is manifest in the restriction of external phenomena to rational patterns.
+>
+>Every day, we make assumptions about the technologies we encounter. Toasters brown bread. Light switches turn on or off. Clock hands travel clockwise. We generalize our experiences; future interactions are expected to be similar, and other technologies of the same genre are expected to operate in familiar ways. Rarely do we have the opportunity to stop and think about the possibility that things might be different.
+>
+>Designers work to prevent this possibility by designing technology in ways that enforce predictability. Doors become obligatory points of passage, through which human traffic must pass. Sophisticated means of forecasting and measurement are developed to render the natural world tame. A predictable world, in turn, suggests that artifacts be just as predictable. In this way, predictability becomes self-supporting, this cycle a realization of the image of the ouroboros--a snake biting its own tail.
+>
+>Reflective design offers us the possibility of changing all this. As users, we are faced with technologies that contradict the behaviors and situations we have taken for granted. Toasters might write reminders on the user's hand. Light switches might be made of wood or velvet. Clocks might not measure hours, minutes and seconds.
+>
+>As designers, producing reflective designs introduces questions about the nature of predictability by inviting us to explore design spaces off the beaten path. What motivates us to produce predictable technologies? Are there viable alternative paths that we can take?
+>
+>[http://www.cs.cornell.edu/people/sengers/projects/reflectivedesign/predictability.html](http://www.cs.cornell.edu/people/sengers/projects/reflectivedesign/predictability.html)
 
 ### Day 1
 
 #### Dijkstra's algorithm
+
+![](https://www.dropbox.com/s/qgvdsuhmf0v0erg/Dijkstra_Animation.gif?raw=1)
 
 > Dijkstra's algorithm is an algorithm for finding the shortest paths between nodes in a graph, which may represent, for example, road networks. It was conceived by computer scientist Edsger W. Dijkstra in 1956 and published three years later.
 >
@@ -109,13 +121,22 @@ Environmental readout based image creation?
 
 #### Bargello Quilts
 
+![](https://www.dropbox.com/s/58xrqkdcbihkshq/2d692fd3811d432c1abbe5a2e1539036.jpg?raw=1)
+![](https://www.dropbox.com/s/ey2asldcsz9mt1v/Bargello.jpg?raw=1)
+![](https://www.dropbox.com/s/e4f99ehva3wc0b1/blue_raindot_bargello%2Bat%2Bmichaelmillerfabrics.com.png?raw=1)
+
 [https://www.craftsy.com/blog/2014/02/what-is-bargello-quilting/](https://www.craftsy.com/blog/2014/02/what-is-bargello-quilting/)
 
 #### Frieder Nake
 
+![](https://www.dropbox.com/s/mmpnfzjnn3qby7s/tumblr_ky2fc1wGCv1qav3uso1_1280.jpg?raw=1)
+
 >Frieder Nake ist ein deutscher Mathematiker, Informatiker und Pionier der Computerkunst.
 
 #### Manfred Mohr
+
+![](https://www.dropbox.com/s/ie9btuppyxgdii8/6a570688961c6178b5978d9f01ccc804.jpg?raw=1)
+![](https://www.dropbox.com/s/z397jbsy42nuyzd/8fad4db994b305807fbb647e3a2ee7d4.jpg?raw=1)
 
 >Manfred Mohr ist ein Digitalkunst-Pionier.
 
@@ -123,11 +144,16 @@ Environmental readout based image creation?
 
 #### Vera Molnar
 
+![](https://www.dropbox.com/s/vz6r3o7whn41bww/2011ET5282_jpg_l.jpg?raw=1)
+![](https://www.dropbox.com/s/ed0qnovf6quh5te/2009BX5017_jpg_l.jpg?raw=1)
+
 [http://collections.vam.ac.uk/item/O549052/homage-a-bela-bartok-print-molnar-vera/](http://collections.vam.ac.uk/item/O549052/homage-a-bela-bartok-print-molnar-vera/)
 
 [https://en.wikipedia.org/wiki/B%C3%A9la_Bart%C3%B3k](https://en.wikipedia.org/wiki/B%C3%A9la_Bart%C3%B3k)
 
 #### Cory Arcangel
+
+![](https://www.dropbox.com/s/5whnmg7ew7j7oya/Cory-Arcangel-Shania-Lakes-2015.png?raw=1)
 
 Snowbunny/Lakes
 
