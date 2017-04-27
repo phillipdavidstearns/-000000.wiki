@@ -9,6 +9,12 @@ later i tried to convert pictures into .mp3s and played around with the sound pi
 
 # 02_using glitches as graphical element
 
+## 02.1 glitchart / vaporwave
+
+?_techniques_?
+-by hand (accidents will happen)
+-pixelsorting
+
 
 # 03_authenticity vs aesthetic
 
