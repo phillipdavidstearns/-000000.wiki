@@ -9,4 +9,4 @@
 * [Jonas](https://github.com/phillipdavidstearns/-000000/wiki/Jonas)
 * [Malte](https://github.com/phillipdavidstearns/-000000/wiki/Malte-Research-WIP)
 * [Eric](https://github.com/phillipdavidstearns/-000000/wiki/Eric)
-* [Marina] (https://github.com/phillipdavidstearns/-000000/wiki/Marina)
+* [Marina](https://github.com/phillipdavidstearns/-000000/wiki/Marina)
