@@ -29,7 +29,9 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 ![](https://www.dropbox.com/s/cctgtep5rg15ggn/4pbplus01.gif?raw=1)
 
 ![](https://www.dropbox.com/s/h37nogc9bnwququ/41screenshot.png?raw=1)
+
 [http://yksoft1.blogspot.de/2007_08_01_archive.html](http://yksoft1.blogspot.de/2007_08_01_archive.html)
+
 [Google Übersetzer Link](https://translate.google.de/translate?hl=de&sl=zh-CN&tl=en&u=http%3A%2F%2Fyksoft1.blogspot.de%2F2007_08_01_archive.html)
 
 #### Upgrade loss
@@ -37,7 +39,29 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 ![](?raw=1)
 [https://www.google.de/search?q=upgrade+loss&ie=utf-8&oe=utf-8&client=firefox-b-ab&gfe_rd=cr&ei=NW3vWKmwD_TJXu3dpMgP](https://www.google.de/search?q=upgrade+loss&ie=utf-8&oe=utf-8&client=firefox-b-ab&gfe_rd=cr&ei=NW3vWKmwD_TJXu3dpMgP)
 
-[https://customer.io/blog/loss-aversion-upgrade-emails.html](https://customer.io/blog/loss-aversion-upgrade-emails.html)
+![](https://www.dropbox.com/s/w7ndd4l1y9ode1t/5followupcc-upgrade-email-loss.png?raw=1)
+
+>The Psychology of Upgrade Emails: Make Something to Lose
+>
+>Not wanting to let go of what you think is yours is a powerful emotion. That feeling of resistance and protest of >“it’s mine!” bends the rational decision-making process. This is called loss aversion
+>
+>[https://customer.io/blog/loss-aversion-upgrade-emails.html](https://customer.io/blog/loss-aversion-upgrade-emails.html)
+
+The Science Behind How to Win Influence and Persuade Subscribers
+
+Reciprocity
+When somebody does something nice for you, you want to return the favor.
+
+Commitment and Consistency
+Once people make a choice, they’re motivated to stick to that stance because they want to appear consistent.
+
+Social Proof
+Monkey say, monkey do — especially when you want to fit in with a certain community or culture.
+
+Liking
+If you like me, you’re more likely to say yes to me.
+
+
 
 [https://thenextweb.com/dd/2015/09/03/5-psychology-secrets-for-great-interaction-design/#.tnw_JEKD3LWN](https://thenextweb.com/dd/2015/09/03/5-psychology-secrets-for-great-interaction-design/#.tnw_JEKD3LWN)
 
