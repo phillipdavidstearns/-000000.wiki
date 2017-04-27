@@ -17,7 +17,7 @@ same inspirations, different outcome, but still the same._wip
 
 ### 02.1.1 memewave
 #### 02.1.1.1 simpsonswave
-[(if you came this far, you also can click this link)](https://www.youtube.com/watch?v=8AAjOpG5gAI)
+[(i wish i was at home and watching bad copied simpsons tapes, looped with remixed 80s music)](https://www.youtube.com/watch?v=8AAjOpG5gAI)
 
 
 ?_techniques_?
