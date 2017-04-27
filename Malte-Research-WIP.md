@@ -154,12 +154,15 @@ Environmental readout based image creation?
 #### Cory Arcangel
 
 ![](https://www.dropbox.com/s/5whnmg7ew7j7oya/Cory-Arcangel-Shania-Lakes-2015.png?raw=1)
+![](https://www.dropbox.com/s/8a7kk7uwqnjtpkj/vomit-lakes-2015-064-full-database-ih.jpg?raw=1)
 
 Snowbunny/Lakes
 
 >Arcangel’s work seeks to interpret and evaluate the technologies prevalent in today’s society. Snowbunny / Lakes (2015) is from a series of screen-based works consisting of pop culture images digitally manipulated to appear with a rippling ‘lake’ effect. Created using a Java applet, a small Internet-based program which uses the Java programming language, the effect was prevalent on personal websites in the late 90s but has been rarely used since and has dated over time.
 
 #### Constant Dullaart
+
+![](https://www.dropbox.com/s/vlr9qugtvmz0g8k/d4a295e8dfa955171fecd9aea0f3fe14.jpg?raw=1)
 
 Glowing Edges_7.10
 
@@ -169,12 +172,20 @@ Glowing Edges_7.10
 
 #### Daniel Temkin
 
+![](﻿https://www.dropbox.com/s/uddznczst9rypae/Vancouver.jpg?raw=1)
+![](https://www.dropbox.com/s/u59c6kv90dux1wn/tree10_NEWDETAIL.jpg?raw=1)
+
 [http://danieltemkin.com/StraightenedTrees](http://danieltemkin.com/StraightenedTrees)
 
 #### Siebren Versteeg
 
+![](https://www.dropbox.com/s/4jjks9wy885h4s2/01.jpg?raw=1)
+![](https://www.dropbox.com/s/h9wby9lktjum4l2/554217954_780x439.jpg?raw=1)
+
 #### Pixel Sorting
 
+![](https://www.dropbox.com/s/zh9q1tsy5eqlo22/zXOKZny.png?raw=1)
+![](https://www.dropbox.com/s/1wzjt0u7obvzx23/1.png?raw=1)
 
 
 ### Additional material
