@@ -9,7 +9,7 @@ later i tried to convert pictures into .mp3s and played around with the sound th
 
 # 02_using glitches as graphical element
 
-# 02.1_?_techniques_?
+## 02.1_?_techniques_?
 
 -by hand (accidents will happen)
 >interrupting save process on purpose
