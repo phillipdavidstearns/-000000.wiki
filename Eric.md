@@ -23,9 +23,16 @@ same inspirations, different outcome, but still the same._wip
 ?_techniques_?
 
 -by hand (accidents will happen)
+>interrupting save process on purpose
+>open the file in another format
+>messing with the code
 
 -pixelsorting
+-databending
+-datamoshing
 
+ever played a picture as a sound? ever tried to integrate a picture into sound?
+![caturday](https://github.com/phillipdavidstearns/-000000/blob/master/cats%20in%20music%20file.jpg)
 
 # 03_authenticity vs aesthetic
 
