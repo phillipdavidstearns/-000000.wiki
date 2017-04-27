@@ -20,12 +20,19 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 
 #### Windows 3.0 Program Manager
 
+![](https://www.dropbox.com/s/nmmfnv5mfw96cmj/2win31.gif?raw=1)
+
 #### Windows 3.0 Paintbrush
 
+![](https://www.dropbox.com/s/fy2crb0vw6ebjf7/3windows31_14-11344058.jpg?raw=1)
+
+![](https://www.dropbox.com/s/cctgtep5rg15ggn/4pbplus01.gif?raw=1)
+![](https://www.dropbox.com/s/h37nogc9bnwququ/41screenshot.png?raw=1)
 [http://yksoft1.blogspot.de/2007_08_01_archive.html](http://yksoft1.blogspot.de/2007_08_01_archive.html)
 
 #### Upgrade loss
 
+![](?raw=1)
 [https://www.google.de/search?q=upgrade+loss&ie=utf-8&oe=utf-8&client=firefox-b-ab&gfe_rd=cr&ei=NW3vWKmwD_TJXu3dpMgP](https://www.google.de/search?q=upgrade+loss&ie=utf-8&oe=utf-8&client=firefox-b-ab&gfe_rd=cr&ei=NW3vWKmwD_TJXu3dpMgP)
 
 [https://customer.io/blog/loss-aversion-upgrade-emails.html](https://customer.io/blog/loss-aversion-upgrade-emails.html)
