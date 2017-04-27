@@ -52,3 +52,11 @@ Kuny's essay is predominantly aimed at issues of preservation. In the 20 years s
 ***
 
 ### Notes from: [Escaping the Digital Dark Age]() by Stewart Brand - Published in Library Journal - vol. 124. Issue 2, p46-49. - February, 1999.
+
+>"Hillis suggests, we are now in a period that may be a maddening blank to future historians--a Dark Age--because nearly all of our art, science, news, and other records are being created and stored on media that we know can't outlast even our own lifetimes."
+
+>"If raw data can be kept accessible as well as stored, history will become a different discipline, closer to a science, because it can use marketers' data-mining techniques to detect patterns hidden in the data. You could fast-forward history, tease out correlated trends, zoom in on particular moments."
+
+***
+
+### [DNA As Archival Storage](https://en.wikipedia.org/wiki/DNA_digital_data_storage)
