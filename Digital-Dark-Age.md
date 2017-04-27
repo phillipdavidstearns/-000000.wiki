@@ -1,6 +1,12 @@
-At the moment, these are only research notes from documents addressing the notion of the Digital Dark Age.
+At the moment, these are only research notes from documents addressing the notion of the Digital Dark Age. The term is pre existing and so far can be traced back to 1997 in with the writing of Terry Kuny. More recently, New York radio station WNYC did a feature story on the Digital Dark Age in June of 2015, following a [widely covered warning by Google Vice President Vint Cert](http://www.npr.org/sections/thetwo-way/2015/02/13/386000092/internet-pioneer-warns-our-era-could-become-the-digital-dark-ages).
 
+Today, the wikipedia has more or less synthesized a common understanding of the term:
 
+>"The digital dark age is the perception of a possible future situation where it will be difficult or impossible to read historical electronic documents and multimedia, because they have been recorded in an obsolete and obscure file format. The name derives from the term Dark Ages in the sense that there would be a relative lack of written record, as documents are transferred to digital formats and original copies lost." --<https://en.wikipedia.org/wiki/Digital_dark_age>
+
+The predominant concern is in a future hypothetical condition. My hypothesis is that this concern with future data loss is incomplete and that data loss is not simply a matter of failing to preserve a record, but in some instances, the inability to capture a record to begin with. Beyond that, it's not simply a matter of record making or being disconnected from knowledge in the future. A key feature of the Dark Ages in medieval times was simply a lack of access to knowledge. This may have been a loss of written record, but today we are faced with a range of scenarios preventing access to knowledge. Having information is not simply enough. In the following notes, I'll attempt to compile the current boundary of our understanding of what the Digital Dark Age is and attempt to extend that understanding to include a growing number of actants limiting access to, the production and the distribution of, and the preservation of knowledge.
+
+***
 
 ### Notes from: [A Digital Dark Ages? Challenges in the Preservation of Electronic Information](https://archive.ifla.org/IV/ifla63/63kuny1.pdf) by [Terry Kuny](http://kuny.ca/blogs/about/) - last revised August 27, 1997
 
