@@ -29,7 +29,7 @@ same inspirations, different outcome, but still the same._wip
 
 [(instead of reading about why vaporwave-art sucks, listen to a vaporwave classic)](https://www.youtube.com/watch?v=unN7QvSWSTo)
 
-### 02.1.1 memewave
+### 02.1.1 memewave ("we have to go deeper")
 #### 02.1.1.1 simpsonswave
 [(i wish i was at home and watching bad copied simpsons tapes, looped with remixed 80s music)](https://www.youtube.com/watch?v=8AAjOpG5gAI)
 
