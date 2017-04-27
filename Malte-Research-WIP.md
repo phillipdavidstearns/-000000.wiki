@@ -47,21 +47,23 @@ Short notes, based on topics discussed in the seminar with Phillip David Stearns
 >
 >[https://customer.io/blog/loss-aversion-upgrade-emails.html](https://customer.io/blog/loss-aversion-upgrade-emails.html)
 
-The Science Behind How to Win Influence and Persuade Subscribers
+![](https://www.dropbox.com/s/o6f8wtwmh5r2uev/51persuasive_donuts.jpg?dl=0)
 
-Reciprocity
-When somebody does something nice for you, you want to return the favor.
-
-Commitment and Consistency
-Once people make a choice, they’re motivated to stick to that stance because they want to appear consistent.
-
-Social Proof
-Monkey say, monkey do — especially when you want to fit in with a certain community or culture.
-
-Liking
-If you like me, you’re more likely to say yes to me.
-
-
+>The Science Behind How to Win Influence and Persuade Subscribers
+>
+>Reciprocity
+>When somebody does something nice for you, you want to return the favor.
+>
+>Commitment and Consistency
+>Once people make a choice, they’re motivated to stick to that stance because they want to appear consistent.
+>
+>Social Proof
+>Monkey say, monkey do — especially when you want to fit in with a certain community or culture.
+>
+>Liking
+>If you like me, you’re more likely to say yes to me.
+>
+>[https://customer.io/blog/psychology-persuasion-marketing.html](https://customer.io/blog/psychology-persuasion-marketing.html)
 
 [https://thenextweb.com/dd/2015/09/03/5-psychology-secrets-for-great-interaction-design/#.tnw_JEKD3LWN](https://thenextweb.com/dd/2015/09/03/5-psychology-secrets-for-great-interaction-design/#.tnw_JEKD3LWN)
 
