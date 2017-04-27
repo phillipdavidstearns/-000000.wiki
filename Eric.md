@@ -16,7 +16,9 @@ later i tried to convert pictures into .mp3s and played around with the sound pi
 
 
 ?_techniques_?
+
 -by hand (accidents will happen)
+
 -pixelsorting
 
 
