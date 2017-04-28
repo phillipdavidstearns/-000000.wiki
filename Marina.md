@@ -1,8 +1,8 @@
-#Capitalism . Democracy . Society. Technology . Information .
+## Capitalism . Democracy . Society. Technology . Information .
 
-####Defective Democracy
-####Megacities, Desorientation and orientation
-####The split between technology and society
+###### ## Defective Democracy
+###### ## Megacities, Desorientation and orientation
+###### ## The split between technology and society
 
 **Democracy a dream ?**
 (Max Frisch)
