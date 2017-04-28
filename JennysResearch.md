@@ -1,0 +1,39 @@
+# Void and Glitch and Human Traces in Google Photosphere 
+lesson 3
+
+# CollectingSpammails
+lesson 3
+
+
+# What are you doing FaceApp?
+lesson 3
+FaceApp is an app to simply take a photo (of you) and transform the face to male, female, hot, old, young smiling and smiling hard.
+This is an example with a picture of Justin Bieber. He is known to look quite androgynous and the results look quite believable.
+
+(Image)
+
+The following two images are supposed to be an average male and an average female face. Against my expectations it is not producing the opposite sex face.
+
+(Image)
+
+Next I tested the App under more unusual conditions with a _drawing_ of my face. 
+
+(Image)
+
+
+Since the App has less informations to build on it seems to add much more and reveals more of his algorithm. 
+To amplify this I put in 4 states of abstractions.
+
+(Image)
+
+The algorithm behind FaceApp seams to simply trace specific parts of a face and add or enhance this parts.
+It seams as if it takes my drawing styles into account.
+
+# The Face Behind FaceApp
+lesson 4
+
+(Image)
+
+
+A repeated use (see "i am sitting in a room" - x) is revealing faces behind the App which can be seen as societies limited view on the human beauty standards, aging processes, race and culture. 
+The results let you associate (japanese doll, Putin, the Pope) and makes you wonder what stands behind this algorithms. 
