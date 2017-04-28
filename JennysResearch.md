@@ -35,5 +35,5 @@ lesson 4
 (Image)
 
 
-A repeated use (see "i am sitting in a room" - x) is revealing faces behind the App which can be seen as societies limited view on the human beauty standards, aging processes, race and culture. 
+A repeated use (see "i am sitting in a room" - Alvin Lucier) is revealing faces behind the App which can be seen as societies limited view on the human beauty standards, aging processes, race and culture. 
 The results let you associate (japanese doll, Putin, the Pope) and makes you wonder what stands behind this algorithms. 
