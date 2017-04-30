@@ -116,22 +116,28 @@ Paolo Cirio<br>
 "We generate money by serving Google text advertisments on a network of hidden Websites. With this money we automatically buy Google shares. We buy Google via their own advertisment! Google eats itself - but in the end "we" own it!"<br>
 
 ## _optimization of parenting, part 2_
-Addie Wagenknecht
-<http://www.placesiveneverbeen.com/details/optimization-of-parenting-part-2>
+![](https://static1.squarespace.com/static/57ac48808419c28d7984a9ac/t/57ac540c15d5db281ea7dd77/1470911501845/?format=1500w)<br>
+Addie Wagenknecht<br>
+<http://www.placesiveneverbeen.com/details/optimization-of-parenting-part-2><br>
+"In order to optimize as much of the routine tedious monotony of parenthood as possible and make it an option for all women to have both her creative work and children we must optimize the process of parenting. The automatic repetitive task can be transferred to other devices, without affecting 'the development of the baby. This frees the mother to do their creative work without having to factor or budget for the high cost of childcare or feel she is pigeonholed into the role because it is simply 'a women's nature'."<br>
 	
 ## _data and dragons_
-Addie Wagenknecht
-<http://www.placesiveneverbeen.com/details/data-and-dragons>
+![](https://static1.squarespace.com/static/57ac48808419c28d7984a9ac/t/57ac4d129de4bbdfe9899a49/1470909715491/15152637373_518e8c8de5_c.jpg?format=2500w)<br>
+Addie Wagenknecht<br>
+<http://www.placesiveneverbeen.com/details/data-and-dragons><br>
+"_Kilohydra: A Love Letter to Chelsea [Manning] and xxxx.xxx_ [above] is a series of custom printed circuit boards that intercept and log data from it’s surrounding. Connected by Ethernet cables, Kilohydra anthropomorphizes a server room, a eulogy to a time where the online experience was anonymous and unknown. Information is processed but the sculpture never shares its findings."<br>
 	
 ## _Dolmen_
-Mario De Vega
-<http://portfolio.mariodevega.info/F041>
-Listening station for telecommunications radio frequencies
+![](http://payload488.cargocollective.com/1/22/716520/12068591/_MG_4354_1600_c.jpg)<br>
+Mario De Vega<br>
+<http://portfolio.mariodevega.info/F041><br>
+"a sound installation based on the amplification of high frequency electromagnetic signals produced by wireless electronic devices, translated into an array of sound events amplified through 8 pairs of wireless headphones."<br>
 
 ## _Satellite Tracking_
-Victor Mazon
-<http://victormazon.com/wrks/sound/>
-Need to get better documentation from him!
+![](http://victormazon.com/typo3temp/GB/victor_mazon_d178b90f16.jpg)<br>
+Victor Mazon<br>
+<http://victormazon.com/wrks/sound/><br>
+The artists builds a series of antennae to track the location or various satellites.<br>
 
 ## _The Lie Machine_
 ![](http://www.jamieallen.com/wp-content/uploads/2014/06/liemachine_0.jpg)<br>
