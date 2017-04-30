@@ -155,3 +155,9 @@ Daniel C. Howe, Moushon Zer-Aviv, Helen Nissinbaum<br>
 ![Abstract Browsing](http://www.abstractbrowsing.net/nytimes.png)<br>
 Rafael Rozendaal<br>
 <http://www.abstractbrowsing.net><br>
+
+## _Infoesque_
+![](http://www.khandossos.com/wp-content/uploads/2017/04/FG_Infoesque-1_72dpi_light-3.jpg)<br>
+Navine G. Khan-Dossos<br>
+<http://www.khandossos.com/works/infoesque/><br>
+"a new series of larger works on canvas that explore the design strategies of Rumiyah magazine, which took over the propaganda mantel when Dabiq ceased publication in October 2016. The pages are presented as posters focusing deliberately on the use of Islamic art and data visualizations as two forms of authoritative aesthetics deployed by Daesh in their self-branding."<br>
