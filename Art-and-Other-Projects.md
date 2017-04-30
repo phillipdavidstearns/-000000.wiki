@@ -88,32 +88,32 @@ Christoph Wachter & Mathias Jud<br>
 ## _Autonomous Trap 001_
 ![](http://jamesbridle.com/content/1-works/4-autonomous-trap-001/1-autonomous-trap-001-003.jpg)<br>
 James Bridle<br>
-<http://shorttermmemoryloss.com/portfolio/project/autonomous-trap-001/><br>
+<http://jamesbridle.com/works/autonomous-trap-001><br>
 "Ground markings to trap autonomous vehicles using "no entry" and other glyphs."<br>
 
+## _Every CCTV Camera (CC)_
+![](http://jamesbridle.com/content/1-works/7-every-cctv-camera-cc/1-31720589183_75a2ac242b_k.jpg)<br>
+James Bridle<br>
+<http://jamesbridle.com/works/every-cctv-camera-cc><br>
+"Every CCTV Camera on a walk around London's Congestion Charge Zone"<br>
 
-## _welcome.js_
-James Bridle
-<http://shorttermmemoryloss.com/portfolio/project/welcomejs/>
-cute
-
-## _Every CCTV Camera_
-James Bridle
-<http://shorttermmemoryloss.com/portfolio/project/every-cctv-camera/>
-	
 ## _Dronestagram_
-James Bridle
-<http://shorttermmemoryloss.com/portfolio/project/dronestagram/>
-related: <http://metadata.joshbegley.com/>
+![](http://jamesbridle.com/content/1-works/66-dronestagram/100_dronestagram.jpg)<br>
+James Bridle<br>
+<http://jamesbridle.com/works/dronestagram><br>
+related: <http://metadata.joshbegley.com/><br>
 
 ## _Loophole for All_
-Paolo Cirio
-<https://paolocirio.net/work/loophole-for-all/>
-	
+![](https://paolocirio.net/work/loophole-for-all/pics/Loophole4All-Caymans-Certificates.jpg)<br>
+Paolo Cirio<br>
+<https://paolocirio.net/work/loophole-for-all/> | <http://loophole4all.com/><br>
+"This artwork undermined the idea of having a company "on paper" in countries considered financial offshore centers. The artist unveiled over 200000 Cayman Islands companies and reversed global finance machination through conceptual art."<br>
+
 ## _Google Will Eat Itself_
-Paolo Cirio
-<http://www.googlewilleatitself.com/>
-fun idea but points to a kind of futility
+![](http://www.googlewilleatitself.com/img/GWEI_SYSTEM.gif)<br>
+Paolo Cirio<br>
+<http://www.googlewilleatitself.com/><br>
+"We generate money by serving Google text advertisments on a network of hidden Websites. With this money we automatically buy Google shares. We buy Google via their own advertisment! Google eats itself - but in the end "we" own it!"<br>
 
 ## _optimization of parenting, part 2_
 Addie Wagenknecht
