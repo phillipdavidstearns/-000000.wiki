@@ -132,11 +132,18 @@ Victor Mazon
 Need to get better documentation from him!
 
 ## _The Lie Machine_
-Jamie Allen
-<http://www.jamieallen.com/the-lie-machine/>
+![](http://www.jamieallen.com/wp-content/uploads/2014/06/liemachine_0.jpg)<br>
+Jamie Allen<br>
+<http://www.jamieallen.com/the-lie-machine/><br>
+"The Lie Machine is a recreation of an early instrument for the processing of voice with Voice Stress Analysis algorithms. The highly contested vocal micro-tremors detection technique can be applied surreptitiously, even posthumously, to vast sources of live and recorded spoken audio. The archive chosen for this analysis is a set of audiobook autobiographies, each read by its author: Decision Points by George W. Bush, Going Rogue: An American Life by Sarah Palin, A Journey: My Political Life by Tony Blair, My Life by Bill Clinton, The Audacity of Hope: Thoughts on Reclaiming the American Dream by Barack Obama."<br>
 
 ## _AdNauseam_
 ![AdNauseam](https://adnauseam.io/img/screenshots@2x.png)<br>
 Daniel C. Howe, Moushon Zer-Aviv, Helen Nissinbaum<br>
 <https://adnauseam.io/><br>
 "AdNauseam is a free browser extension designed to obfuscate browsing data and protect users from tracking by advertising networks. At the same time, AdNauseam serves as a means of amplifying users' discontent with advertising networks that disregard privacy and facilitate bulk surveillance agendas."<br>
+
+## _Abstract Browsing_
+![Abstract Browsing](http://www.abstractbrowsing.net/nytimes.png)<br>
+Rafael Rozendaal<br>
+<http://www.abstractbrowsing.net><br>
