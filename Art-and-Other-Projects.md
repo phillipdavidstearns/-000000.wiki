@@ -137,7 +137,7 @@ Mario De Vega<br>
 ![](http://victormazon.com/typo3temp/GB/victor_mazon_d178b90f16.jpg)<br>
 Victor Mazon<br>
 <http://victormazon.com/wrks/sound/><br>
-The artists builds a series of antennae to track the location or various satellites.<br>
+The artists builds a series of antennae to track the location of various satellites.<br>
 
 ## _The Lie Machine_
 ![](http://www.jamieallen.com/wp-content/uploads/2014/06/liemachine_0.jpg)<br>
