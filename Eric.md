@@ -16,9 +16,9 @@ i. e. photoshop
 - scaling content aware [I](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/mona%20lisa.jpg)-[II](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/mona%20lisa%20content%20aware%20scaling.jpg)
 
 ### open the file in another format
-Step 1: open picture in photoshop, save as .bmp
-Step 2: [open picture in audacity](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/picture%20as%20sound%20before.png)
-Step 2.5: [listen to the picture](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/eric%20facebook.bmp.mp3)
+Step 1 : open picture in photoshop, save as .bmp
+Step 2 : [open picture in audacity](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/picture%20as%20sound%20before.png)
+Step 2.5 : [listen to the picture](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/eric%20facebook.bmp.mp3)
 Step 3: [play around](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/picture%20as%20sound%20after.png)
 Step 4: save as picture and look at it
 [before](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/eric%20facebook%20copy.jpg)
