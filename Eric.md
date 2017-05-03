@@ -21,7 +21,7 @@ i. e. photoshop
 [listen to the picture](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/eric%20facebook.bmp.mp3)
 3. [play around](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/picture%20as%20sound%20after.png)
 4. save as picture and look at it
-[before](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/eric%20facebook%20copy.jpg)[after](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/eric%20facebook_audacity.jpg)
+[before](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/eric%20facebook%20copy.jpg) and [after](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/eric%20facebook_audacity.jpg)
 
 - by hand (accidents will happen)
 - interrupting save process on purpose
