@@ -14,8 +14,7 @@ This is an example with a picture of Justin Bieber. He is known to look quite an
 
 The following two images are supposed to be an average male and an average female face. Against my expectations it is not producing the opposite sex face.
 
-![average female](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/average_female.jpg)
-![average male](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/average_male.jpg)
+![average female](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/average_female.jpg)![average male](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/average_male.jpg)
 
 Next I tested the App under more unusual conditions with a _drawing_ of my face. 
 
