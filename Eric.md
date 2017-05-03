@@ -12,11 +12,10 @@ later i tried to convert pictures into .mp3s and played around with the sound th
 ## 02.1_?_techniques_?
 - abusing the programm (using something for a purpose for which it wasn't supposed to be used)
 i. e. photoshop
-_[content aware auto fill](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/ERIC_autofill.gif)
+- [content aware auto fill](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/ERIC_autofill.gif)
+- scaling content aware [I](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/mona%20lisa.jpg)-[II](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/mona%20lisa%20content%20aware%20scaling.jpg)
 
-_scaling content aware [I](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/mona%20lisa.jpg)-[II](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/mona%20lisa%20content%20aware%20scaling.jpg)
-
--open the file in another format
+- open the file in another format
 Step 1: open picture in photoshop, save as .bmp
 Step 2: [open picture in audacity](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/picture%20as%20sound%20before.png)
 Step 2.5: [listen to the picture](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/eric%20facebook.bmp.mp3)
@@ -25,9 +24,9 @@ Step 4: save as picture and look at it
 [before](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/eric%20facebook%20copy.jpg)
 [after](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/eric%20facebook_audacity.jpg)
 
--by hand (accidents will happen)
--interrupting save process on purpose
--messing with the code
+- by hand (accidents will happen)
+- interrupting save process on purpose
+- messing with the code
 
 -pixelsorting
 -databending
