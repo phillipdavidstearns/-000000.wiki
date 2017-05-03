@@ -10,11 +10,18 @@ later i tried to convert pictures into .mp3s and played around with the sound th
 # 02_using glitches as graphical element
 
 ## 02.1_?_techniques_?
+- abusing the programm (like using something for a purpose which it wasn't supposed to be used)
+-- photoshop
+--- auto fill content aware
+
+
+--- scaling content aware
+
 
 -by hand (accidents will happen)
->interrupting save process on purpose
->open the file in another format
->messing with the code
+-interrupting save process on purpose
+-open the file in another format
+-messing with the code
 
 -pixelsorting
 -databending
