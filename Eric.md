@@ -48,6 +48,7 @@ same inspirations, different outcome, but still the same._wip
 # 03_authenticity vs aesthetic
 
 # 04_inspirations
+[google maps autofill](https://qz.com/624202/these-google-maps-glitches-are-the-stuff-of-nightmares/)
 
 # 05_projects
 ![what am i doing with my life?](https://github.com/phillipdavidstearns/-000000/blob/master/tunnelblick.gif)
