@@ -10,21 +10,25 @@ lesson 3
 FaceApp is an app to simply take a photo (of you) and transform the face to male, female, hot, old, young smiling and smiling hard.
 This is an example with a picture of Justin Bieber. He is known to look quite androgynous and the results look quite believable.
 
-(Image)
+[JustinBieber](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/JustinBieber.jpg)
 
 The following two images are supposed to be an average male and an average female face. Against my expectations it is not producing the opposite sex face.
 
-(Image)
+[average female](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/average_female.jpg)
+[average male](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/average_male.jpg)
 
 Next I tested the App under more unusual conditions with a _drawing_ of my face. 
 
-(Image)
-
+[selfportrait 1](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/selfportrait_1.jpg)
+[selfportrait 2](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/selfportrait_2.jpg)
 
 Since the App has less informations to build on it seems to add much more and reveals more of his algorithm. 
 To amplify this I put in 4 states of abstractions.
 
-(Image)
+[abstraction 1](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/abstractions_1.jpg)
+[abstraction 2](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/abstractions_2.jpg)
+[abstraction 3](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/abstractions_3.jpg)
+[abstraction 4](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/abstractions_4.jpg)
 
 The algorithm behind FaceApp seams to simply trace specific parts of a face and add or enhance this parts.
 It seams as if it takes my drawing styles into account.
