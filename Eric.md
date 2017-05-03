@@ -13,7 +13,7 @@ later i tried to convert pictures into .mp3s and played around with the sound th
 - abusing the programm (using something for a purpose for which it wasn't supposed to be used)
 i. e. photoshop
 --- [content aware auto fill](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/ERIC_autofill.gif)
---- scaling content aware [I] (https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/mona%20lisa.jpg)[II](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/mona%20lisa%20content%20aware%20scaling.jpg)
+--- scaling content aware [I](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/mona%20lisa.jpg)[II](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/mona%20lisa%20content%20aware%20scaling.jpg)
 
 -open the file in another format
 Step 1: open picture in photoshop, save as .bmp
