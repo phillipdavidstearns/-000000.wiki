@@ -18,7 +18,7 @@ i. e. photoshop
 ### open the file in another format
 1. open picture in photoshop, save as .bmp
 2. [open picture in audacity](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/picture%20as%20sound%20before.png)
-2.5. [listen to the picture](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/eric%20facebook.bmp.mp3)
+2,5. [listen to the picture](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/eric%20facebook.bmp.mp3)
 3. [play around](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/picture%20as%20sound%20after.png)
 4. save as picture and look at it
 [before](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/eric%20facebook%20copy.jpg)[after](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/Eric/eric%20facebook_audacity.jpg)
