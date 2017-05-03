@@ -14,12 +14,11 @@ This is an example with a picture of Justin Bieber. He is known to look quite an
 
 The following two images are supposed to be an average male and an average female face. Against my expectations it is not producing the opposite sex face.
 
-![average female](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/average_female.jpg)![average male](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/average_male.jpg)
+<img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/average_female.jpg" width="485"/> <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/average_male.jpg" width="485"/>
 
 Next I tested the App under more unusual conditions with a _drawing_ of my face. 
 
-![selfportrait 1](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/selfportrait_1.jpg)
-![selfportrait 2](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/selfportrait_2.jpg)
+<img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/selfportrait_1.jpg" width="485"/> <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week3/selfportrait_2.jpg" width="485"/>
 
 Since the App has less informations to build on it seems to add much more and reveals more of his algorithm. 
 To amplify this I put in 4 states of abstractions.
@@ -34,8 +33,7 @@ It seams as if it takes my drawing styles into account.
 
 # The Face Behind FaceApp
 lesson 4
-
-(Image)
+<img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/fem_09.jpg" width="200"/> <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/male_7.jpg" width="200"/> <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/old_22.jpg" width="200"/> <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/young_18.jpg" width="200"/> <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/hot_99.jpg" width="200"/> <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/smile_47.jpg" width="200"/> <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/smilehard_135.jpg" width="200"/>
 
 
 A repeated use (see "i am sitting in a room" - Alvin Lucier) is revealing faces behind the App which can be seen as societies limited view on the human beauty standards, aging processes, race and culture. 
