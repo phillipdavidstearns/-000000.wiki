@@ -47,3 +47,12 @@ The results let you associate (japanese doll, Putin, the Pope) and makes you won
 To test the consistency of the glitch i tried the same procedure with the most neutral smiley face.
 
 <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/anim_neutral_400.gif" width="340"/>
+
+And with some text to fool the App.
+
+<img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/anim_font_400.gif" width="340"/>
+
+If you mix some filters you can create some painting like looks.
+
+<img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/paintings_1.jpg" width="170"/> <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/paintings_2.jpg" width="170"/> <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/paintings_3.jpg" width="170"/>
+
