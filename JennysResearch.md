@@ -24,6 +24,7 @@ Wikipedia "photospere"
 
 # What are you doing FaceApp?
 lesson 3
+
 FaceApp is an app to simply take a photo (of you) and transform the face to male, female, hot, old, young smiling and smiling hard.
 This is an example with a picture of Justin Bieber. He is known to look quite androgynous and the results look quite believable.
 
@@ -65,6 +66,10 @@ To test the consistency of the glitch i tried the same procedure with the most n
 And with some text to fool the App.
 
 <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/anim_font_400.gif" width="340"/>
+
+
+#Let me use you, FaceApp
+lesson 5
 
 If you mix some filters you can create some painting like looks.
 
