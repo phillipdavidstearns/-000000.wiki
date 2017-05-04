@@ -46,4 +46,4 @@ The results let you associate (japanese doll, Putin, the Pope) and makes you won
 
 To test the consistency of the glitch i tried the same procedure with the most neutral smiley face.
 
-<img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/neutral_0.jpg" width="340"/>
+<img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/anim_neutral_400.gif" width="340"/>
