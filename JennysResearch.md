@@ -4,11 +4,17 @@ lesson 3
 > The photosphere is a star's outer shell from which light is radiated.The term itself is derived from Ancient Greek roots, φῶς, φωτός/phos, photos meaning "light" and σφαῖρα/sphaira meaning "sphere", in reference to the fact that it is a spherical surface that is perceived to emit light. It extends into a star's surface until the plasma becomes opaque, equivalent to an optical depth of approximately 2/3.[1] In other words, a photosphere is the deepest region of a luminous object, usually a star, that is transparent to photons of certain wavelengths.
 Wikipedia "photospere"
 
-![photosphere](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/Photosphere/Photosphere.pdf)
+![photosphere](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/Photosphere/Photosphere_1.png)
+![photosphere](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/Photosphere/Photosphere_2.png)
+![photosphere](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/Photosphere/Photosphere_3.png)
+![photosphere](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/Photosphere/Photosphere_4.png)
 
 # CollectingSpammails
 lesson 3
 
+I am collecting spam mails since a while. I don't know what to do with it yet.
+
+![spammails](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/Spammails/spammails.png)
 
 # What are you doing FaceApp?
 lesson 3
@@ -57,4 +63,3 @@ And with some text to fool the App.
 If you mix some filters you can create some painting like looks.
 
 <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/paintings_1.jpg" width="170"/> <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/paintings_2.jpg" width="170"/> <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/paintings_3.jpg" width="170"/>
-
