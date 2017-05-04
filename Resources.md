@@ -22,3 +22,6 @@ This is where I'll be sharing my research and resources. At the moment, things a
 
 ## Processing Code:
 * [fourSquares](https://github.com/phillipdavidstearns/-000000/tree/master/lectureResources/1%20(13:04:2017)/Processing/fourSquares) - a demonstration of working in Processing
+
+## Glitch Art:
+* [Glitch Art Resources *Extended Remix*](https://github.com/osromusic/Glitch-Arts-Resources)
