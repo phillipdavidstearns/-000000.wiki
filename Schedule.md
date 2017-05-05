@@ -7,10 +7,10 @@ This schedule is still unfolding. The current list represents the topics I was i
 
 
 ## May
-* 04/05/2017 - Cyber Attacks & Cyber Security
-* 11/05/2017 - VPN, Tor, PGP, RSA, SHA - Anonymity + Privacy
-* 18/05/2017 - The Internet of Things
-* 25/05/2017 - Bots
+* 04/05/2017 - Glitch Art Techniques
+* 11/05/2017 - Cyber Attacks: Botnets, Weaponized Malware
+* 18/05/2017 - Cyber Security: VPN, Tor, PGP, RSA, SHA - Anonymity + Privacy
+* 25/05/2017 - Data Mining, Big Data, Machine Learning
 
 ## June
 * 01/06/2017 - Student Project Check-in
