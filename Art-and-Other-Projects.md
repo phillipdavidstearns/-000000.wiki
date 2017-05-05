@@ -4,6 +4,11 @@ Clément Lambelet<br>
 <https://c-lambelet.com/en/projects/collateral-visions/><br>
 "Collateral Visions is an investigation of human singularity inside algorithmic and computer visions. Presented as an installation, this project is a new reading of the visions born from the ideology of control societies. They are presented as a constellation : pictures retrieved from drone strikes videos confront staged portraits made with an airport body scanner."<br>
 
+## _No Man's Land_
+![](http://payload150.cargocollective.com/1/11/364580/5313539/Strada-Provinciale-3--Apulia--Italy--2013_900.jpg)<br>
+Mishka Henner<br>
+<http://cargocollective.com/mishkahenner/filter/works/2011-4><br>
+A collection of google street view images that capture what appear to be women soliciting sex in the outskirts of large european cities. exploring ‘the margins of urban and rural environments’, the locations of the google street coordinates have been sourced from the online forums where men share local knowledge on the whereabouts of sex workers.<br>
 ## _Stranger Visions_
 ![stranger visions by heather dewey-hagborg](http://deweyhagborg.com/content/1-projects/5-stranger-visions/_sample3_face_web.jpg)<br>
 Heather Dewey-Hagborg<br>
