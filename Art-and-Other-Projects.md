@@ -1,3 +1,9 @@
+## _Autonomy Cube_
+![](http://www.paglen.com/img/madrid1.jpg)<br>
+Trevor Paglen<br>
+<http://www.paglen.com/?l=work&s=cube><br>
+A sculptural object that provides acts as a wifi router over Tor as well as a Tor relay node.<br>
+
 ## _Collateral Visions_
 ![](https://c-lambelet.com/assets/img/projets/collateral_visions/2COL/1440/CL_Collateral_Visions_14.jpg)<br>
 Clément Lambelet<br>
