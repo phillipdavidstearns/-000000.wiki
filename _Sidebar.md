@@ -6,7 +6,7 @@
 ### [Resources](https://github.com/phillipdavidstearns/-000000/wiki/Resources)
 * [GitHub Branches How To](https://github.com/phillipdavidstearns/-000000/wiki/How-to-Work-with-Branches-in-GitHub)
 ### [Art Projects](https://github.com/phillipdavidstearns/-000000/wiki/Art-and-Other-Projects)
-### [Student Projects](https://github.com/phillipdavidstearns/-000000/wiki/Student-Projects)
+### [Student Research](https://github.com/phillipdavidstearns/-000000/wiki/Student-Research)
 * [Jonas](https://github.com/phillipdavidstearns/-000000/wiki/Jonas)
 * [Malte](https://github.com/phillipdavidstearns/-000000/wiki/Malte-Research-WIP)
 * [Eric](https://github.com/phillipdavidstearns/-000000/wiki/Eric)
