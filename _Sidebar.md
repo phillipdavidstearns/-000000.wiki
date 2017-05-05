@@ -1,5 +1,6 @@
 ### [Home](https://github.com/phillipdavidstearns/-000000/wiki/)
 ### [Schedule](https://github.com/phillipdavidstearns/-000000/wiki/Schedule)
+### [Seminar Repository](https://github.com/phillipdavidstearns/-000000)
 ### [Research](https://github.com/phillipdavidstearns/-000000/wiki/Research)
 * [Digital Dark Age](https://github.com/phillipdavidstearns/-000000/wiki/Digital-Dark-Age)
 ### [Resources](https://github.com/phillipdavidstearns/-000000/wiki/Resources)
