@@ -1,16 +1,4 @@
-This is where I'll be sharing my research and resources. At the moment, things are a bit disorganized. The most comprehensive collection of resources can be found in this Google Spreadsheet:
-
-[#000000 - Resources (Google Docs - Spreadsheet)](https://docs.google.com/spreadsheets/d/11SK6vh8Ivoc_0ITiGAgpqmozJtNqvq2UeHUUCJYUFEk/edit?usp=sharing)
-
-## A General List of Topics:
-* Digital Dark Age
-* Digital Materiality
-* Digital Materialism
-* Cyber Warfare
-* Net Neutrality
-* Algorithms
-* Digital Fundamentals
-* Security and Privacy
+A practical resource for getting started with the technical aspects related to Digital Dark Age research topics.
 
 ## Working with GitHub
 * [Getting Started in GitHub](https://guides.github.com/activities/hello-world/)
