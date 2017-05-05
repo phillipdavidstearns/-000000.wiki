@@ -8,6 +8,7 @@ Students are encouraged to work with and through the material presented, to eith
 
 ## Useful Things:
 * [Schedule](https://github.com/phillipdavidstearns/-000000/wiki/Schedule)
-* [Resources and Reference Materials](https://github.com/phillipdavidstearns/-000000/wiki/Resources)
+* [Resources](https://github.com/phillipdavidstearns/-000000/wiki/Resources)
+* [Research and Reference Material](https://github.com/phillipdavidstearns/-000000/wiki/Research)
 * [Student Projects](https://github.com/phillipdavidstearns/-000000/wiki/Student-Projects)
-* [Course Repository](https://github.com/phillipdavidstearns/-000000)
+* [Seminar Repository](https://github.com/phillipdavidstearns/-000000)
