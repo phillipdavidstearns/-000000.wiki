@@ -1,3 +1,5 @@
+A collection of art and design projects that critically engage in issues of surveillance, privacy, algorithmic autonomy, internet as commons, internet economies and ecologies, military technologies, computer vision, darknet, content filtration, technologically mediated human affect, and more.
+
 ## _Autonomy Cube_
 ![](http://www.paglen.com/img/madrid1.jpg)<br>
 Trevor Paglen<br>
