@@ -21,7 +21,27 @@ note: pixel sorting is a technique to create visual glitches
 * [Troxum – Lucky Sun](https://www.youtube.com/watch?v=iYKE9LrcBfQ) – music video which makes use of pixel sorting
 
 
-## 2. websites as art
+## 2. Internet Art
+
+### Internet art defintion
+
+>Internet art (often referred to as net art) is a form of digital artwork distributed via the Internet. This form of art has circumvented the traditional dominance of the gallery and museum system, delivering aesthetic experiences via the Internet. In many cases, the viewer is drawn into some kind of interaction with the work of art. Artists working in this manner are sometimes referred to as net artists.
+
+>Internet art can happen outside the technical structure of the Internet, such as when artists use specific social or cultural Internet traditions in a project outside of it. Internet art is often—but not always—interactive, participatory, and multimedia-based. Internet art can be used to spread a message, either political or social, using human interactions.
+
+>The term Internet art typically does not refer to art that has been simply digitized and uploaded to be viewable over the Internet. This can be done through a web browser, such as images of paintings uploaded for viewing in an online gallery. Rather, this genre relies intrinsically on the Internet to exist, taking advantage of such aspects as an interactive interface and connectivity to multiple social and economic cultures and micro-cultures. It refers to the Internet as a whole, not only to web-based works.
+
+[(source)](https://en.wikipedia.org/wiki/Internet_art)
+
+### net.art
+
+>net.art refers to a group of artists who have worked in the medium of Internet art since 1994. The main members of this movement are Vuk Ćosić, Jodi.org, Alexei Shulgin, Olia Lialina, and Heath Bunting (irational.org, Daniel García Andújar, Heath Bunting, Rachel Baker and Minerva Cuevas). Although this group was formed as a parody of avant garde movements by writers such as Tilman Baumgärtel, Josephine Bosma, Hans Dieter Huber and Pit Schultz, their individual works have little in common.
+
+>The term "net.art" is also used as a synonym for net art or Internet art and covers a much wider range of artistic practices. In this wider definition, net.art means art that uses the Internet as its medium and that cannot be experienced in any other way. Typically net.art has the Internet and the specific socio-culture that it spawned as its subject matter but this is not required.
+
+[(source)](https://en.wikipedia.org/wiki/Net.art)
+
+### web artist collection
 
 Collection of artists who use the web browser as their canvas for creating interactive art
 
@@ -29,6 +49,18 @@ Collection of artists who use the web browser as their canvas for creating inter
 * [Zach Scott](http://weinventyou.net/)
 * [Jonas Lund](https://jonaslund.biz/)
 
+### survival of internet art
+
+note: a lot of early internet art is not accessible anymore due to technical reasons. (digital dark age)
+
+this might be one of the reasons for the post-internet movement: one of its aspects is to bring "internet materials" to a physical environment, because this way it can "survive".
+
+### links
+
+* [jodi.org](http://jodi.org)
+* [0100101110101101.org](http://0100101110101101.org)
+* [Rhizome](https://rhizome.org) – "Rhizome commissions, presents, and preserves internet art."
+* [NET ART ANTHOLOGY by Rhizome](https://anthology.rhizome.org/)
 
 
 ## 3. unorganized
