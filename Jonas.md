@@ -51,7 +51,7 @@ Collection of artists who use the web browser as their canvas for creating inter
 
 ### survival of internet art
 
-note: a lot of early internet art is not accessible anymore due to technical reasons. (digital dark age)
+note: a lot of early internet art is not accessible anymore due to technical reasons. (reference: digital dark age)
 
 this might be one of the reasons for the post-internet movement: one of its aspects is to bring "internet materials" to a physical environment, because this way it can "survive".
 
