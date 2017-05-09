@@ -73,6 +73,8 @@ unsorted list of interesting digital projects i stumbled upon during my research
 * [abstract browsing](http://www.abstractbrowsing.net/) – chrome plugin that replaces all elements on a web site with a colored rectangle
 * [text free browsing](http://www.newrafael.com/text-free-browsing/) – chrome plugin that turns off all texts on a website
 * [Strange Beasts](https://vimeo.com/209070629) - dystopic sci-fi short film about augmented reality
+* [Crytch](http://crytch.com/) – "a webtool that makes private messaging fun, easy and secure."
+* [n.nfshost.com](http://n.nfshost.com/) – meta browser game/riddle which makes use of browser tools
 
 
 ## 4. expanded cinema
