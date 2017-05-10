@@ -6,21 +6,22 @@ Definition:
 
 ## Classification of Activity:
 
-* *Cybercrime*
+* **[Cybercrime](https://en.wikipedia.org/wiki/Cybercrime)** - "Offenses that are committed against individuals or groups of individuals (including organizations, governments, companies) with a criminal motive to intentionally harm the reputation of the victim or cause physical or mental harm, or loss, to the victim directly or indirectly, using modern telecommunication networks such as Internet (networks including but not limited to Chat rooms, emails, notice boards and groups) and mobile phones (Bluetooth/SMS/MMS)." - Debarati Halder and K. Jaishankar
 
-* *[Hacktivism](https://en.wikipedia.org/wiki/Hacktivism)* - (a portmanteau of hack and activism) is the subversive use of computers and computer networks to promote a political agenda. With roots in hacker culture and hacker ethics, its ends are often related to the free speech, human rights, or freedom of information movements.
+* **[Hacktivism](https://en.wikipedia.org/wiki/Hacktivism)** - (a portmanteau of hack and activism) is the subversive use of computers and computer networks to promote a political agenda. With roots in hacker culture and hacker ethics, its ends are often related to the free speech, human rights, or freedom of information movements.
 
-* *[Cyberespionage](https://en.wikipedia.org/wiki/Cyber_spying)* is the act or practice of obtaining secrets and information without the permission and knowledge of the holder of the information (personal, sensitive, proprietary or of classified nature), from individuals, competitors, rivals, groups, governments and enemies for personal, economic, political or military advantage using methods on the Internet, networks or individual computers.
+* **[Cyber Espionage / Cyber Spying](https://en.wikipedia.org/wiki/Cyber_spying)** - is the act or practice of obtaining secrets and information without the permission and knowledge of the holder of the information (personal, sensitive, proprietary or of classified nature), from individuals, competitors, rivals, groups, governments and enemies for personal, economic, political or military advantage using methods on the Internet, networks or individual computers.
 
-* *[Cyberwarfare](https://en.wikipedia.org/wiki/Cyberwarfare)* - A broader set of concerted activities utilizing techniques of defending and attacking information and computer networks that inhabit cyberspace, often through a prolonged cyber campaign or series of related campaigns. It denies an opponent's ability to do the same, while employing technological instruments of war to attack an opponent's critical computer systems.
+* **[Cyberwarfare](https://en.wikipedia.org/wiki/Cyberwarfare)** - A broader set of concerted activities utilizing techniques of defending and attacking information and computer networks that inhabit cyberspace, often through a prolonged cyber campaign or series of related campaigns. It denies an opponent's ability to do the same, while employing technological instruments of war to attack an opponent's critical computer systems.
 
-* “*[Cyberterrorism](https://en.wikipedia.org/wiki/Cyberterrorism)*, - the use of computer network tools to shut down critical national infrastructures (such as energy, transportation, government operations) or to coerce or intimidate a government or civilian population, as well as the use of the Internet to conduct violent acts that result in or threaten the loss of life or significant bodily harm in order to achieve political gains through intimidation.
+* **[Cyberterrorism](https://en.wikipedia.org/wiki/Cyberterrorism)**, - the use of computer network tools to shut down critical national infrastructures (such as energy, transportation, government operations) or to coerce or intimidate a government or civilian population, as well as the use of the Internet to conduct violent acts that result in or threaten the loss of life or significant bodily harm in order to achieve political gains through intimidation.
 
 ### Why are cyber attacks launched?
-* To instill fear and uncertainty, to disturb the social order
-* To cause damage to a target: theft, material damage, damage reputation, financial harm, political harm.
-* There is a vulnerability that enables the attack
-* Lulz
+* To instill fear and uncertainty, to disturb the social order.
+* To cause damage, loss, or harm to a target (i.e. theft, financial loss, material loss, physical damage, damage reputation, financial harm, political harm, physical harm, psychological harm).
+* There is a vulnerability that enables the attack.
+* Vigilantism.
+* Lulz.
 
 
 ## Vulnerabilities and Attacks:
