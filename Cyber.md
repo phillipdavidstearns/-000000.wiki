@@ -1,8 +1,8 @@
-# Cyber Attacks
+# [Cyber Attack](https://en.wikipedia.org/wiki/Attack_(computing))
 
 Definition:
 
->“Cyber-attack is any type of offensive maneuver employed by nation-states, individuals, groups, or organizations that targets computer information systems, infrastructures, computer networks, and/or personal computer devices by various means of malicious acts usually originating from an anonymous source that either steals, alters, or destroys a specified target by hacking into a susceptible system.” Financial Weapons of War, 100 Minnesota Law Review 1377 (2016)
+>“Cyber-attack is any type of offensive maneuver employed by nation-states, individuals, groups, or organizations that targets computer information systems, infrastructures, computer networks, and/or personal computer devices by various means of malicious acts usually originating from an anonymous source that either steals, alters, or destroys a specified target by hacking into a susceptible system.” Financial Weapons of War, 100 Minnesota Law Review 1377 (2016) - <https://en.wikipedia.org/wiki/Cyber-attack#cite_note-1>
 
 ## Classification of Activity:
 
@@ -21,13 +21,14 @@ Definition:
 * To cause damage, loss, or harm to a target (i.e. theft, financial loss, material loss, physical damage, damage reputation, financial harm, political harm, physical harm, psychological harm).
 * There is a vulnerability that enables the attack.
 * Vigilantism.
-* Lulz.
+* [Lulz.](http://www.urbandictionary.com/define.php?term=lulz)
 
 
 ## Vulnerabilities and Attacks:
 
+* [Zero-day](https://en.wikipedia.org/wiki/Zero-day_(computing))
 * Backdoor - A backdoor in a computer system, a cryptosystem or an algorithm, is any secret method of bypassing normal authentication or security controls.
-* Denial of Service Attack - DoS, DDoS, PDoS
+* [Denial of Service Attack](https://en.wikipedia.org/wiki/Denial-of-service_attack#Reflected_.2F_spoofed_attack) - DoS, DDoS, PDoS
 * Direct-access attack
 * Eavesdropping
 * Spoofing
@@ -37,6 +38,7 @@ Definition:
 * Clickjacking
 * Social engineering
 
+### Techniques
 
 * SQLi
 * Defacement
@@ -50,10 +52,12 @@ Definition:
 * Malicious iframe
 * Radio Hijacking
 
-### Syntactic vs Semantic
+### Syntactic vs Semantic Attacks
 * Syntactic attacks involve the use of malicious software including viruses, worms and trojan horses.
 * Semantic attacks involve the modification of correct information or the dissemination of incorrect information.
 
+### Malware
+#### Randsomware
 #### Viruses
 * Self-replicating program that can attach itself to another program or file in order to reproduce.
 
@@ -140,8 +144,6 @@ All three of these are likely to attack an individual and establishment through 
 ## User Behavior Analytics
 
 ## Network Penetration Testing
-
-main source: https://en.wikipedia.org/wiki/Cyber-attack#cite_note-1
 
 2 - http://www.hackmageddon.com/
 
