@@ -6,12 +6,11 @@ Further work will need to be done to download and "archive" essential reference 
 
 ## A General List of Topics:
 * [Digital Dark Age](https://github.com/phillipdavidstearns/-000000/wiki/Digital-Dark-Age)
-* Digital Materialism
-* Cyber Warfare
-* Cyber Security
+* [Cyber Warfare + Cyber Security](https://github.com/phillipdavidstearns/-000000/wiki/Cyber)
+* Privacy + Anonymity
 * Net Neutrality
+* Digital Materialism
 * Algorithmic Accountability
 * Digital Fundamentals
-* Privacy
 * Big Data
 * Data Mining
