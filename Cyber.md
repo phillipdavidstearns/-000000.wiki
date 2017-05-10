@@ -57,18 +57,18 @@ Definition:
 * Semantic attacks involve the modification of correct information or the dissemination of incorrect information.
 
 ### Malware
-#### Ransomware
-#### Viruses
+#### [Ransomware](https://en.wikipedia.org/wiki/Ransomware)
+#### [Viruses](https://en.wikipedia.org/wiki/Computer_virus)
 * Self-replicating program that can attach itself to another program or file in order to reproduce.
 
-#### Worms
+#### [Worms](https://en.wikipedia.org/wiki/Computer_worm)
 * Self sustaining running programs.
 * Do not need another file or program to replicate.
 * Replicate over a network using protocols.
 * Make use of known system vulnerabilities to penetrate and execute their code.
 * Can be designed for espionage, to monitor and collect server and traffic activities then transmit back to its creator.
 
-#### Trojan Horses
+#### [Trojan Horses](https://en.wikipedia.org/wiki/Trojan_horse_(computing))
 * Designed to perform a legitimate task but also performs an unknown, unwanted activity.
 * Can form the basis of many viruses and worms installing onto the computer as key loggers and backdoor software.
 * Can be imbedded in software packages.
@@ -96,7 +96,6 @@ All three of these are likely to attack an individual and establishment through 
 ### Internet Services
 ### Websites
 ### Forums
-
 
 ### Infrastructure Targets
 
