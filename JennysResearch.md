@@ -21,6 +21,15 @@ Since i am more interested into the technics and the people behind this I took a
 > The photosphere is a star's outer shell from which light is radiated.The term itself is derived from Ancient Greek roots, φῶς, φωτός/phos, photos meaning "light" and σφαῖρα/sphaira meaning "sphere", in reference to the fact that it is a spherical surface that is perceived to emit light. It extends into a star's surface until the plasma becomes opaque, equivalent to an optical depth of approximately 2/3.[1] In other words, a photosphere is the deepest region of a luminous object, usually a star, that is transparent to photons of certain wavelengths.
 Wikipedia "photospere"
 
+# Using Photosphere
+lesson 5
+
+To explore photosphere I downloaded the google app myself and started to experiment.
+
+(image)
+
+The new room that I am exploring is an interesting surface to design and to publish information.
+You could maybe even use it to "hide" information in a kind of "public" place.
 
 # What are you doing FaceApp?
 lesson 3
