@@ -26,7 +26,7 @@ lesson 5
 
 To explore photosphere I downloaded the google app myself and started to experiment.
 
-<img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/Photosphere/week5/photosphere_1.jpg" width="340"/>
+<img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/Photosphere/week5/photosphere_1.jpg" width="340"/> <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/Photosphere/week5/photosphere_2.jpg" width="340"/>
 
 The new room that I am exploring is an interesting surface to design and to publish information.
 You could maybe even use it to "hide" information in a kind of "public" place.
