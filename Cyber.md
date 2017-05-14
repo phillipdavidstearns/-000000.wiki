@@ -77,25 +77,25 @@ All three of these are likely to attack an individual and establishment through 
 
 ## Targets and Systems as Risk
 
-### Automobiles
-### Internet of Things
-### Industry
-### Government
-### Individuals
-### Organization
-### Healthcare
-### Finance
-### Cryptocurrency
-### Education
-### Law
-### Military
-### News
-### Social Media
-### Airlines
-### Online Services
-### Internet Services
-### Websites
-### Forums
+* Automobiles
+* Internet of Things
+* Industry
+* Government
+* Individuals
+* Organization
+* Healthcare
+* Finance
+* Cryptocurrency
+* Education
+* Law
+* Military
+* News
+* Social Media
+* Airlines
+* Online Services
+* Internet Services
+* Websites
+* Forums
 
 ### Infrastructure Targets
 
@@ -135,14 +135,6 @@ All three of these are likely to attack an individual and establishment through 
 * Retention systems (Dams)
 
 #### Early Warning Sirens
-
-
-# Cyber Security (IT Security)
-
-## Threat Modeling
-## User Behavior Analytics
-
-## Network Penetration Testing
 
 2 - http://www.hackmageddon.com/
 
