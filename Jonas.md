@@ -75,6 +75,9 @@ unsorted list of interesting digital projects i stumbled upon during my research
 * [Strange Beasts](https://vimeo.com/209070629) - dystopic sci-fi short film about augmented reality
 * [Crytch](http://crytch.com/) – "a webtool that makes private messaging fun, easy and secure."
 * [n.nfshost.com](http://n.nfshost.com/) – meta browser game/riddle which makes use of browser tools
+* [googlewilleatitself.com](http://www.googlewilleatitself.com/)
+* [welcome.js](https://github.com/stml/welcomejs)
+* [wwwwwwwwwwwwww.net](http://wwwwwwwwwwwwww.net/) – The top million most visited websites, showing the ones you have visited
 
 
 ## 4. expanded cinema
