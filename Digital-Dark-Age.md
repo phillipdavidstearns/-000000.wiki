@@ -1,15 +1,23 @@
-At the moment, these are only research notes from documents addressing the notion of the Digital Dark Age. The term is pre existing and so far can be traced back to 1997 in with the writing of Terry Kuny. More recently, New York radio station WNYC did a feature story on the Digital Dark Age in June of 2015, following a [widely covered warning by Google Vice President Vint Cert](http://www.npr.org/sections/thetwo-way/2015/02/13/386000092/internet-pioneer-warns-our-era-could-become-the-digital-dark-ages).
+Notes from and thoughts concerning documents addressing the notion of the Digital Dark Age. The term is pre-existing and so far can be traced back to 1997 in the writing of Terry Kuny. More recently the New York radio station, WNYC, aired a feature on the Digital Dark Age in June of 2015, following a [widely covered warning by Google Vice President Vint Cert](http://www.npr.org/sections/thetwo-way/2015/02/13/386000092/internet-pioneer-warns-our-era-could-become-the-digital-dark-ages).
 
-Today, the wikipedia has more or less synthesized a common understanding of the term:
+Today, Wikipedia has more or less synthesized a common understanding of the term:
 
 >"The digital dark age is the perception of a possible future situation where it will be difficult or impossible to read historical electronic documents and multimedia, because they have been recorded in an obsolete and obscure file format. The name derives from the term Dark Ages in the sense that there would be a relative lack of written record, as documents are transferred to digital formats and original copies lost." --<https://en.wikipedia.org/wiki/Digital_dark_age>
 
-The predominant concern is in a future hypothetical condition. My hypothesis is that this concern with future data loss is incomplete and that data loss is not simply a matter of failing to preserve a record, but in some instances, the inability to capture a record to begin with. Beyond that, it's not simply a matter of record making or being disconnected from knowledge in the future. A key feature of the Dark Ages in medieval times was simply a lack of access to knowledge. This may have been a loss of written record, but today we are faced with a range of scenarios preventing access to knowledge. Having information is not simply enough. In the following notes, I'll attempt to compile the current boundary of our understanding of what the Digital Dark Age is and attempt to extend that understanding to include a growing number of actants limiting access to, the production and the distribution of, and the preservation of knowledge.
+The hypothesis I am working to develop is that the notion of the Digital Dark Age as described in 1997 is in need of re-examination and revision. My ulterior motive is to expand and reframe the initial concerns outlined by Kuny and Brand not merely as some hypothetical future disaster-to-be-averted through better archival practices, but as a general condition that requires constant vigilance and action.
+
+At the moment, all I have are questions:
+
+Why Digital Dark Age? To evoke the Dark Age is already flirting with controversy. Where did the term Dark Age originate? How has its understanding evolved? What, if anything, was Dark about the Dark Ages? What are the current scholarly debates concerning the use of the term to describe the Medieval period?
+
+20 years have past since the term Digital Dark Age was coined. What was the initial problem the term was meant to describe? How does it align with previous understandings or misunderstandings about the Dark Age itself? Have we made any progress in the effort to prevent its arrival? Infact, according to those initial writings, what would such an arrival entail? In the time since, have other related concerns emerged that still need to be addressed?
+
+This may have been a loss of written record, but today we are faced with a range of scenarios preventing access to knowledge. Having information is not simply enough. In the following notes, I'll attempt to compile the current boundary of our understanding of what the Digital Dark Age is and attempt to extend that understanding to include a growing number of actants limiting access to, the production and the distribution of, and the preservation of knowledge.
 
 I'm beginning to compile a list of core issues contributing to an extended set of concerns regarding the Digital Dark Age:
 * Media Literacy
-* Access to Information Technologies
 * Access to Information
+* Access to Information Technologies
 * Net Neutrality
 
 In the field of media literacy, individuals should have a basic grasp of the foundation of computational concepts especially as it pertains to their relationship to algorithms. The future is here, but it hasn't been equally distributed across society. Those who do not have access to information technologies are at an increasing disadvantage to corporate, government, and other organizational or institutional structures that have. Access to information comes down to two forms, direct lack of access, or indirect lack as a result of not having the proper tools for accessing the contents of information. This is akin to having access to a million titles, but without the assistance of a searchable catalog system (manual or otherwise). Net Neutrality is an issue that is alive today in the US. At present, the internet is treated as a public utility, meaning that ISP and telecommunications companies could not charge different rates for tiered access to the infrastructure they provide. There is a real possibility that this designation as a public utility will be stripped by the Legislative branch, there by allowing telecommunications companies to setup tiered access to the internet infrastructure. The most important side effect is that these corporation will be able to effectively limit or determine through cost structuring the accessibility of information, or to put it another way, free speech.
@@ -27,9 +35,9 @@ Terry Kuny opens the essay with this ominous quote:
 
 History only ends if we want it to, and the desire for something to end is to be rid of perceived constraints. What would those constraints be in this case? Part of the answer lies in understanding what forces brought about the technological change that we see driving this trend and the figures and events responsible for shaping those forces. Though the Internet ([history of](https://en.wikipedia.org/wiki/History_of_the_Internet)) developed from the data packet switching network [ARPANET](https://en.wikipedia.org/wiki/ARPANET), which was heavily funded by DARPA with the goal to "exploit new computer technologies to meet the needs of military command and control", the networks and protocols wound up revolutionizing the financial sector.
 
->"As we moves into the electronic era of digital objects2 , it is important to know... we are moving into an era where much of what we know today, much of what is coded and written electronically, will be lost forever. We are, to my mind, living in the midst of digital Dark Ages; consequently, much as monks of times past, it falls to librarians and archivists to hold to the tradition which reveres history and the published heritage of our times."
+>"As we move into the electronic era of digital objects2 , it is important to know... we are moving into an era where much of what we know today, much of what is coded and written electronically, will be lost forever. We are, to my mind, living in the midst of digital Dark Ages; consequently, much as monks of times past, it falls to librarians and archivists to hold to the tradition which reveres history and the published heritage of our times."
 
-By digital objects, Kuny refers to a concept similar to that of Lev Manovich’s New Media Object. This is not only to refer to electronic records or texts but to the whole complex ecology of digital media and multimodal  multimedia. Kuny also posits that we are presently in digital Dark Ages. Here is a summary of his observations leading to his assessment:
+By digital objects, Kuny refers to a concept similar to that of Lev Manovich’s New Media Object. This is not only to refer to electronic records or texts but to the whole complex ecology of digital media and multimodal  multimedia. Kuny also posits that we are presently in a digital Dark Age. Here is a summary of his observations leading to his assessment:
 
 > * "Enormous amounts of digital information are already lost forever... Many large data-sets in governments and
 universities world-wide have been made obsolete by changing technologies."
@@ -48,18 +56,18 @@ information."
 
 Some of the points, I've left out. My reason for doing so is that the tendency of his observations toward addressing concerns of preservation. The burden of responsibility is distributed between the individuals, who must take preliminary steps to ensure good archival practices; the libraries, whose responsibility it will be to continue to archive and preserve despite an increase in material and decrease in financial means; and the government, whose role it will be to ensure that libraries are able to properly expand and maintain their digital archives, to guard them against future loss or obsolescence.
 
-Kuny then lays out the groundwork for addressing the problems. Much of his remarks are aimed at librarians.
+Kuny then lays out the groundwork for addressing the problems. Much of his remarks are aimed at librarians, archivists and other professionals concerned with preservation.
 In closing:
 
 >"Digital collections facilitate access, but do not facilitate preservation. Being digital means
 being ephemeral. Digital places greater emphasis on the here-and-now rather than the
 long-term, just-in-time information rather than just-in-case."
 
-Kuny's essay is predominantly aimed at issues of preservation. In the 20 years since its last revision, it would be interesting to see how libraries, individuals, corporations, institutions, and governments have worked towards guarding against such information loss. The Internet has changed vastly since Kuny's writing and whole new dimensions of a digital Dark Ages have emerged, some of which are related to the concerns of expressed his essay, some are completely new concerns that have come with the evolution of digital communications and media.
+Kuny's essay is predominantly aimed at issues of preservation. In the 20 years since its last revision, it would be interesting to see how libraries, individuals, corporations, institutions, and governments have worked towards guarding against such information loss. The Internet's scope, role, and function in society has changed vastly since Kuny's writing and whole new dimensions of a digital Dark Ages have emerged, some of which are related to the concerns of expressed his essay, some are completely new concerns that have come with the evolution of digital communications and media, some of which have been with us and are simply taking new forms in digital media.
 
 ***
 
-### Notes from: [Escaping the Digital Dark Age]() by Stewart Brand - Published in Library Journal - vol. 124. Issue 2, p46-49. - February, 1999.
+### Notes from: [Escaping the Digital Dark Age](http://rense.com/general38/escap.htm) by Stewart Brand - Published in Library Journal - vol. 124. Issue 2, p46-49. - February, 1999.
 
 Stewart Brand isn't a very scholarly writer and his thoughts seem a bit disjunct. This essay comes off as a bit more like expanded bullet points than any coherent definition of a problem or formulation of a particular framework to approach an evolving notion of the Digital Dark Age. He does have some interesting points to contribute:
 
@@ -77,4 +85,6 @@ There is more about a virtual-reality experiment that I need to look into.
 
 ***
 
-### [DNA As Archival Storage](https://en.wikipedia.org/wiki/DNA_digital_data_storage)
+Both Kuny and Brand identify their moment as a digital Dark Age, as a present condition. Kuny's observes that "much of what is coded and written electronically, will be lost forever." While Brand, in a summary of Danny Hillis's remarks at a conference on "Digital Continuity" remarks that "we are now in a period that may be a maddening blank to future historians--a Dark Age." Central to these observations is idea that one characteristic of the Dark Age is the relative scarcity of written record from the period. Kuny and Brand evoke the Dark Age to refer to our present condition in terms of a hypothetical moment in the future where the record of knowledge from our period is lost. It is a perspective from a point in the future reflecting on our present condition.
+
+***
