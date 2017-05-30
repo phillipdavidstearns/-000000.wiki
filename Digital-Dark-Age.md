@@ -1,10 +1,12 @@
-Notes from and thoughts concerning documents addressing the notion of the Digital Dark Age. The term is pre-existing and so far can be traced back to 1997 in the writing of Terry Kuny. More recently the New York radio station, WNYC, aired a feature on the Digital Dark Age in June of 2015, following a [widely covered warning by Google Vice President Vint Cert](http://www.npr.org/sections/thetwo-way/2015/02/13/386000092/internet-pioneer-warns-our-era-could-become-the-digital-dark-ages).
+#### Notes from and thoughts concerning documents addressing the notion of the Digital Dark Age.
 
-Today, Wikipedia has more or less synthesized a common understanding of the term:
+The term is pre-existing and so far can be traced back to 1997 in the writing of Terry Kuny. More recently the New York radio station, WNYC, aired a feature on the Digital Dark Age in June of 2015, following a [widely covered warning by Google Vice President Vint Cert](http://www.npr.org/sections/thetwo-way/2015/02/13/386000092/internet-pioneer-warns-our-era-could-become-the-digital-dark-ages).
+
+Wikipedia has more or less synthesized a common understanding of the term:
 
 >"The digital dark age is the perception of a possible future situation where it will be difficult or impossible to read historical electronic documents and multimedia, because they have been recorded in an obsolete and obscure file format. The name derives from the term Dark Ages in the sense that there would be a relative lack of written record, as documents are transferred to digital formats and original copies lost." --<https://en.wikipedia.org/wiki/Digital_dark_age>
 
-The hypothesis I am working to develop is that the notion of the Digital Dark Age as described in 1997 is in need of re-examination and revision. My ulterior motive is to expand and reframe the initial concerns outlined by Kuny and Brand not merely as some hypothetical future disaster-to-be-averted through better archival practices, but as a general condition that requires constant vigilance and action.
+The hypothesis I am working to develop is that the notion of the Digital Dark Age as described in 1997 is in need of re-examination, revision, and or extension. My ulterior motive is to expand and reframe the initial concerns outlined by Kuny and Brand. Where the two were predominantly concerned with digital continuity as a means of preserving information and thus prevent a hypothetical future in which our present moment would, like the Dark Age of the Early Middle Ages, my work seeks to extend the scope beyond a problem of media and the political economy of the archive, to the very techno-social and political climate of our time. The goal is to give a clearer description of the forces at play in our present moment, the so called Digital Dark Age, so that we may continue to work against this potential future condition from materializing.
 
 At the moment, all I have are questions:
 
@@ -12,7 +14,9 @@ Why Digital Dark Age? To evoke the Dark Age is already flirting with controversy
 
 20 years have past since the term Digital Dark Age was coined. What was the initial problem the term was meant to describe? How does it align with previous understandings or misunderstandings about the Dark Age itself? Have we made any progress in the effort to prevent its arrival? Infact, according to those initial writings, what would such an arrival entail? In the time since, have other related concerns emerged that still need to be addressed?
 
-This may have been a loss of written record, but today we are faced with a range of scenarios preventing access to knowledge. Having information is not simply enough. In the following notes, I'll attempt to compile the current boundary of our understanding of what the Digital Dark Age is and attempt to extend that understanding to include a growing number of actants limiting access to, the production and the distribution of, and the preservation of knowledge.
+Among other features, the Dark Age is characterized by a relative lack of written record of the period. What factors contributed to this apparent lack? What were the points of reference by which the quantity of recorded material were compared and then subsequently judged to be lacking? Is there evidence that records were lost or destroyed? Which records? What body of knowledge was made inaccessible? Was it ever recovered?
+
+Today we are faced with a range of scenarios preventing access to knowledge. Having information is not simply enough. In the following notes, I'll attempt to compile the current boundary of our understanding of what the Digital Dark Age is and attempt to extend that understanding to include a growing number of actants limiting access to, the production and the distribution of, and the preservation of knowledge.
 
 I'm beginning to compile a list of core issues contributing to an extended set of concerns regarding the Digital Dark Age:
 * Media Literacy
