@@ -6,6 +6,7 @@ Further work will need to be done to download and "archive" essential reference 
 
 ## A General List of Topics:
 * [Digital Dark Age](https://github.com/phillipdavidstearns/-000000/wiki/Digital-Dark-Age)
+* Digital Continuity
 * [Cyber Warfare + Cyber Security](https://github.com/phillipdavidstearns/-000000/wiki/Cyber)
 * [Privacy + Anonymity](https://github.com/phillipdavidstearns/-000000/wiki/Privacy)
 * Net Neutrality
