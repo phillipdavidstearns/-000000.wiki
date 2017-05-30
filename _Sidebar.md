@@ -3,6 +3,7 @@
 ### [Seminar Repository](https://github.com/phillipdavidstearns/-000000)
 ### [Research](https://github.com/phillipdavidstearns/-000000/wiki/Research)
 * [Digital Dark Age](https://github.com/phillipdavidstearns/-000000/wiki/Digital-Dark-Age)
+* [Digital Continuity](https://github.com/phillipdavidstearns/-000000/wiki/Digital-Continuity)
 * [Cyberattacks + Cybersecurity](https://github.com/phillipdavidstearns/-000000/wiki/Cyber)
 * [Privacy & Anonymity](https://github.com/phillipdavidstearns/-000000/wiki/Privacy)
 ### [Resources](https://github.com/phillipdavidstearns/-000000/wiki/Resources)
