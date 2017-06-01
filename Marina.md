@@ -1,5 +1,6 @@
 # Research - Part.2
 
+## 1.
 I am interested between the relation Reality/Virtuality. What can we see ? What is the reailty of seeing ? Is virtuality our new reality ?
 Today the aesthetic on internet, Apps, Social Media, is almost the same : smooth, bright, same intensity on photographs. We love to use filters, to edit again and again our personal reality. Flawless : Perfection (Reality seeing on internet).
 I look what kind of images/photographs were on circulation on internet, the trendy one : inadvertent adds, instagram filters photography, photoshopped celebrities, false/collage photographs, selfies...
@@ -27,6 +28,19 @@ The List:
 And i stop - because it was too much.
 I tried one really curious : Meitu. Chinese App, where you can have your skin looks like plastic, have really big mangas eyes, chirurgical surgery on your chin. (Creappy). Well I tried first on myself and on landscapes (It didn't work, even with google deep dream. No idea why..). I wanted to see the effects on already edited celebrities like KK (Kim Kardashian) and on fake/false photography collage of her and Kanye W.
 I could play with it for ever. The effects are amazing.
+(Example)
+
+I compared the names of filters
+(Example)
+
+And I tried to compare the differences between the differents filters on differents apps
+(Example)
+
+## 2.
+2nd Step, I continued in the field of comparation. Specially : Before/after 
+Before/after surgery, before/after photoshop, whit ou whithour makeup...
+Some photographs you don't know if the transformation is true or not. But I like the idea that you can't really be sure of what you see, or of what Internet allowed you to see, give you to see.
+(Example)
 
 
 
