@@ -1,3 +1,37 @@
+# Research - Part.2
+
+I am interested between the relation Reality/Virtuality. What can we see ? What is the reailty of seeing ? Is virtuality our new reality ?
+Today the aesthetic on internet, Apps, Social Media, is almost the same : smooth, bright, same intensity on photographs. We love to use filters, to edit again and again our personal reality. Flawless : Perfection (Reality seeing on internet).
+I look what kind of images/photographs were on circulation on internet, the trendy one : inadvertent adds, instagram filters photography, photoshopped celebrities, false/collage photographs, selfies...
+So I first tried to archive and collect a lot of Apps that offers you possibilities to edit and add filters on your photographs.
+
+The List:
+* Instagram
+* Whitagram
+* Line Camera
+* Afterlight
+* VSCO cam
+* Musemage
+* Filter Grid Photo Editor
+* Photofy content creation tool
+* Face swap
+* Cartoon photo camera
+* Paintlab
+* PIP camera editor
+* Meitu
+* Pomelo - absolute filters, meitu
+* Makeupplus, meitu
+* Beauty cam, meitu
+* Body Shape surgery editor
+
+And i stop - because it was too much.
+I tried one really curious : Meitu. Chinese App, where you can have your skin looks like plastic, have really big mangas eyes, chirurgical surgery on your chin. (Creappy). Well I tried first on myself and on landscapes (It didn't work, even with google deep dream. No idea why..). I wanted to see the effects on already edited celebrities like KK (Kim Kardashian) and on fake/false photography collage of her and Kanye W.
+I could play with it for ever. The effects are amazing.
+
+
+
+----
+# Research - Part.1
 ## Capitalism . Democracy . Society. Technology . Information .
 
 ###### ## Defective Democracy
