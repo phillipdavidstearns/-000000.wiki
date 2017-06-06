@@ -78,6 +78,8 @@ unsorted list of interesting digital projects i stumbled upon during my research
 * [googlewilleatitself.com](http://www.googlewilleatitself.com/)
 * [welcome.js](https://github.com/stml/welcomejs)
 * [wwwwwwwwwwwwww.net](http://wwwwwwwwwwwwww.net/) – The top million most visited websites, showing the ones you have visited
+* [postconscio.us](http://postconscio.us/)
+* [t-e-l-e-p-o-r-t.me](https://t-e-l-e-p-o-r-t.me/)
 
 
 ## 4. expanded cinema
