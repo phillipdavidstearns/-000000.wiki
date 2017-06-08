@@ -31,6 +31,7 @@ To explore photosphere I downloaded the google app myself and started to experim
 
 The new room that I am exploring is an interesting surface to design and to publish information.
 You could maybe even use it to "hide" information in a kind of "public" place.
+In this space we would be able to share a kind of digitalised art gallery. A temporary gallery that is preserved in digital space.
 
 # What are you doing FaceApp?
 lesson 3
