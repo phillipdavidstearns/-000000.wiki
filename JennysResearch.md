@@ -5,6 +5,7 @@ I am collecting spam mails since a while. I don't know what to do with it yet.
 
 ![spammails](https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/Spammails/spammails.png)
 
+edit: i got over 120 till now (beginning of june 2017)
 
 # Void and Glitch and Human Traces in Google Photosphere 
 lesson 3
