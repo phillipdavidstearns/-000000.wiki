@@ -75,7 +75,7 @@ To test the consistency of the glitch i tried the same procedure with the most n
 <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/anim_neutral_400.gif" width="340"/>
 
 
-#Let me use you, FaceApp
+# Let me use you, FaceApp
 lesson 5
 
 If you mix some filters you can create some painting like looks.
@@ -83,7 +83,7 @@ If you mix some filters you can create some painting like looks.
 <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/paintings_1.jpg" width="170"/> <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/paintings_2.jpg" width="170"/> <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/paintings_3.jpg" width="170"/>
 
 
-#Do you like type, FaceApp?
+# Do you like type, FaceApp?
 lesson 5
 
 I tried to fool the App with some text...
