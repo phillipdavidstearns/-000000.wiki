@@ -92,3 +92,22 @@ I tried to fool the App with some text...
 
 ... and tested the border between face recognition and disturbing type on a surface.
 <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week5/faceapp_poster.jpg" width="340"/>
+
+
+# Starting Final Project 
+Researching Facial Recognition
+
+steps to take:
+- do research about faceapp
+- create posters with text that you can alterate with face app - poster is eaten by faceapp
+- i need content so maybe take facial recognition or face or whatever
+where das it end where das it start - defined further
+kinect?
+go deep into facial recognition
+
+kinect - moving closer -> face back to poster
+what do i want? educate? attention? arty
+
+representation of this topics in google bilder
+
+mirroring th eperson in front with facial rec. -> smile, old, young
