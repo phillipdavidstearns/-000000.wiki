@@ -83,7 +83,6 @@ If you mix some filters you can create some painting like looks.
 <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/paintings_1.jpg" width="170"/> <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/paintings_2.jpg" width="170"/> <img src="https://github.com/phillipdavidstearns/-000000/blob/master/StudentProjects/JennysResearch/FaceApp/week4/paintings_3.jpg" width="170"/>
 
 
-
 # Do you like type, FaceApp?
 lesson 5
 
@@ -98,13 +97,21 @@ I tried to fool the App with some text...
 FaceApp is published by the "Russian developer Wireless Lab" and is using neural networks. The CEO is Yaroslav Goncharov. The App seems to be inspired  by @smilevector by Tom White.
 The company states that uploaded photos are stored on the company’s servers and get deleted not long after.
 
+_Source: https://www.theverge.com/tldr/2017/1/27/14412814/faceapp-neural-networks-ai-smile-image-manipulation_
+_https://www.faceapp.com/privacy_
+_https://www.faceapp.com_
+
+I wrote a mail and will see if they answer.
+
  The app doesn't morph images, it uses data to insert missing details like a laugh and wrinkles.
 - everybody can look like a stockimage now
-the results easily can give you uncanny valley moments
+- the results easily can give you uncanny valley moments
 
-Source: https://www.theverge.com/tldr/2017/1/27/14412814/faceapp-neural-networks-ai-smile-image-manipulation
-https://www.faceapp.com/privacy
-https://www.faceapp.com
+- shows you how to look female, old, male, smily
+- shows you alternatives to your current "I"
+- plays with dreams, wishes, fears
+- curiosity
+
 
 # Starting Final Project 
 Researching Facial Recognition
@@ -113,7 +120,7 @@ steps to take:
 - do research about faceapp
 - create posters with text that you can alterate with face app - poster is eaten by faceapp
 - overtime new typography on there?
-- each facefilter one message?
+- each facefilter one message? - one sentence
 - like a campaign?
 - or like a info chart?
 - i need content so maybe take facial recognition or face or whatever
@@ -134,3 +141,14 @@ Artists:
 https://ahprojects.com/projects/
 -> give them too many traces and an overload on data
 https://lustlab.net/kinect/
+https://vimeo.com/31793671
+
+http://www.creativeapplications.net/kinect/
+
+advert respond
+http://theconversation.com/now-advertising-billboards-can-read-your-emotions-and-thats-just-the-start-45519
+
+what do i want to show?
+we are the masters of the algorythms
+computers do what we want
+society is mirrored by the algorythms
