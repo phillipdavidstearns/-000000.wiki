@@ -147,8 +147,10 @@ http://www.creativeapplications.net/kinect/
 
 advert respond
 http://theconversation.com/now-advertising-billboards-can-read-your-emotions-and-thats-just-the-start-45519
+https://www.youtube.com/watch?v=ozZkx-2RRfA
 
 what do i want to show?
 we are the masters of the algorythms
 computers do what we want
 society is mirrored by the algorythms
+
