@@ -157,3 +157,5 @@ society is mirrored by the algorythms
 https://medium.com/matter/this-is-what-your-face-looks-like-to-facebook-f771b3e11ed
 
 http://www.popsci.com/new-japanese-glasses-block-facial-recognition
+
+http://weburbanist.com/2016/11/28/how-to-be-invisible-15-anti-surveillance-designs-installations/2/
