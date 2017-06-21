@@ -154,3 +154,4 @@ we are the masters of the algorythms
 computers do what we want
 society is mirrored by the algorythms
 
+https://medium.com/matter/this-is-what-your-face-looks-like-to-facebook-f771b3e11ed
