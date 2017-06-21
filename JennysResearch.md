@@ -155,3 +155,5 @@ computers do what we want
 society is mirrored by the algorythms
 
 https://medium.com/matter/this-is-what-your-face-looks-like-to-facebook-f771b3e11ed
+
+http://www.popsci.com/new-japanese-glasses-block-facial-recognition
