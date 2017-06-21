@@ -108,7 +108,7 @@ I wrote a mail and will see if they answer.
 - the results easily can give you uncanny valley moments
 
 - shows you how to look female, old, male, smily
-- shows you alternatives to your current "I"
+- shows you alternatives to your current self
 - plays with dreams, wishes, fears
 - curiosity
 
