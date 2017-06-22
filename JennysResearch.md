@@ -161,3 +161,7 @@ http://www.popsci.com/new-japanese-glasses-block-facial-recognition
 http://weburbanist.com/2016/11/28/how-to-be-invisible-15-anti-surveillance-designs-installations/2/
 
 https://birdinflight.com/ru/vdohnovenie/fotoproect/06042016-face-big-data.html
+
+facial halluzination
+
+how to trick facial recognition
