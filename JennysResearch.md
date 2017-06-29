@@ -116,52 +116,34 @@ I wrote a mail and will see if they answer.
 # Starting Final Project 
 Researching Facial Recognition
 
-steps to take:
-- do research about faceapp
-- create posters with text that you can alterate with face app - poster is eaten by faceapp
-- overtime new typography on there?
-- each facefilter one message? - one sentence
-- like a campaign?
-- or like a info chart?
-- i need content so maybe take facial recognition or face or whatever
-where das it end where das it start - defined further
-kinect?
-go deep into facial recognition
+# Artists Projects 
+There are some projects that are concerned with facial recognition.
+Some are inventing glasses to trick it. I would assume piercings with "light" would work too.
 
-kinect - moving closer -> face back to poster
-what do i want? educate? attention? arty
-
-representation of this topics in google bilder
-
-mirroring the person in front with facial rec. -> smile, old, young
-
-https://www.youtube.com/watch?v=Suc5B79qjfE
-
-Artists: 
 https://ahprojects.com/projects/
--> give them too many traces and an overload on data
 https://lustlab.net/kinect/
 https://vimeo.com/31793671
 
-http://www.creativeapplications.net/kinect/
+# Advert Respond
+Face Recognition is already used in Advertisement. Companies can read age and gender and play Adverts that they seem suit the customer. In the end this is simply racism, sexism and ageism.
 
-advert respond
 http://theconversation.com/now-advertising-billboards-can-read-your-emotions-and-thats-just-the-start-45519
 https://www.youtube.com/watch?v=ozZkx-2RRfA
+https://www.youtube.com/watch?v=PZKgAuk6kLM&feature=youtu.be (astra)
+https://www.youtube.com/watch?v=BA1e5rliMwk (listerine)
+http://www.spiegel.de/wirtschaft/gesichtserkennung-im-supermarkt-datensammler-ruesten-auf-a-1150335.html
 
-what do i want to show?
-we are the masters of the algorythms
-computers do what we want
-society is mirrored by the algorythms
 
+# General Links
 https://medium.com/matter/this-is-what-your-face-looks-like-to-facebook-f771b3e11ed
-
 http://www.popsci.com/new-japanese-glasses-block-facial-recognition
-
-http://weburbanist.com/2016/11/28/how-to-be-invisible-15-anti-surveillance-designs-installations/2/
-
 https://birdinflight.com/ru/vdohnovenie/fotoproect/06042016-face-big-data.html
+http://www.creativeapplications.net/kinect/
+https://www.iis.fraunhofer.de/en/ff/sse/ils/dl/shore.html
+https://www.youtube.com/watch?v=Suc5B79qjfE
 
-facial halluzination
 
-how to trick facial recognition
+
+# Conclusion
+I am doing a final project about how to trick facial recognition. The Project will be handed in as a PDF and is not uploaded.
+Its basically about hiding in an overload of data.
