@@ -24,6 +24,9 @@ We also don’t really pay attention that filters we use are the same. The simil
 ![Deformation](https://github.com/marina-u/-000000/blob/master/StudentProjects/Marina/image10.JPG )
 ![Deformation](https://github.com/marina-u/-000000/blob/master/StudentProjects/Marina/image7.JPG)
 ![Deformation](https://github.com/marina-u/-000000/blob/master/StudentProjects/Marina/image4.PNG)
+![Deformation](https://github.com/marina-u/-000000/blob/master/StudentProjects/Marina/snapchat_image0.JPG)
+![Deformation](https://github.com/marina-u/-000000/blob/master/StudentProjects/Marina/snapchat_image2.JPG)
+
 
 # Links
 
@@ -62,7 +65,7 @@ intervention in traditionnal medias, creating his own fake news, simple and radi
 * ### ARTIST - Constant Dulard
 https://motherboard.vice.com/en_us/article/bmvged/an-artist-is-creating-a-facebook-army-out-of-dead-soldiers-names ;
 create fake facebook account
-
+----
 
 
 
