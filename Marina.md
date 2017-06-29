@@ -11,7 +11,8 @@ My research method consist of reading articles about truth and politic, analysin
 Which opinion and position an artist can have side to fake news ? How the artist treats informations on social networks ? Which size to choose ? Satirical ? Radical ? Part of humor and daring. Pay attention to critical points. First constat : fake news’s thematics are almost about politic, or said or written, or targeted politicians. Thematic about terrorism is also « trendy ». Governments, institutions are trying to fight against fake news. Some organisations now checks websites and viral tweets. But the same institutions are sprawling fake news. We live in a world of information overload. It’s difficult to distinguish truth from fiction because of time we spend on reading news, a short time. But still why people sprawls fake news ?  What ’s the content behind ? No one really like fake news but we still does not really pay attention to check if it’s a real or fake news. 
 We also don’t really pay attention that filters we use are the same. The similarity is obvious. The same colors effects, a similar aesthetic. Meitu application catched my attention from the beauty deformations that it propose. The faces are thiner, more white, with bigger eyes. The question of truthfulness, of distortion of reality was the link between fake news and filters. The topic is the « fake » but the information treated are differents: one is pictures, visual information and the second is text and knowledge. 
 
-
+![]( -000000/StudentProjects/Marina/Filters.pdf )
+![]( -000000/StudentProjects/Marina/image9.JPG )
 
 ----
 
