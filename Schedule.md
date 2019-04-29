@@ -14,7 +14,7 @@ This schedule is still unfolding. The current list represents the topics I was i
 
 ## June
 * 01/06/2017 - Student Project Check-in
-* 08/06/2017 - TBD
-* 15/06/2017 - TBD
-* 22/06/2017 - TBD
+* 08/06/2017 - Viruses, Worms, Trojans
+* 15/06/2017 - Online Tracking
+* 22/06/2017 - Artificial Intelligence
 * 29/06/2017 - Final Presentations
